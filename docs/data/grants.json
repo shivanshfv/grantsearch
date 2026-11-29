@@ -1,69 +1,6 @@
 {
- "generated_at": "2026-11-28T05:22:47Z",
+ "generated_at": "2026-11-29T05:22:44Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16242",
-   "source": "EU",
-   "identifier": "DIGITAL-2024-BESTUSE-07-MULTICOUNTRY",
-   "title": "LLM-BRIDGE – Venture Incubation Programme - Open Call for Incubators – 2nd Call",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-09-28",
-   "deadline_model": "single-stage",
-   "budget": 60000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-11-28"
-   ],
-   "next_deadline": "2026-11-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15882",
-   "source": "EU",
-   "identifier": "HORIZON-MISS-2024-CROSS-02-01",
-   "title": "Mission ocean in Slovenian seas — Call for proposals for the provision of financial support to third parties for the implementation of small-scale projects under the RISTANC project",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-09-28",
-   "deadline_model": "single-stage",
-   "budget": 60000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-11-28"
-   ],
-   "next_deadline": "2026-11-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364275",
-   "source": "US",
-   "identifier": "O-BJA-2026-172814",
-   "title": "DOJ FY 2026 Invited to Apply – Model Cities Initiative (MCI)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Bureau of Justice Assistance",
-   "status": "Open",
-   "opening_date": "2026-11-17",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-11-28"
-   ],
-   "next_deadline": "2026-11-28",
-   "first_seen": "",
-   "changed_on": "2026-11-28",
-   "change": "Deadline: 2026-11-30 -> 2026-11-28"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15386",
    "source": "EU",
@@ -909,27 +846,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-02",
-   "source": "EU",
-   "identifier": "HORIZON-NEB-2026-01-BUSINESS-02",
-   "title": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-NEB-2026-01",
-   "status": "Open",
-   "opening_date": "2026-05-05",
-   "deadline_model": "single-stage",
-   "budget": 7000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-01"
-   ],
-   "next_deadline": "2026-12-01",
-   "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-03",
    "source": "EU",
    "identifier": "HORIZON-NEB-2026-01-BUSINESS-03",
@@ -1025,27 +941,6 @@
    "opening_date": "2026-05-05",
    "deadline_model": "single-stage",
    "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-01"
-   ],
-   "next_deadline": "2026-12-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-02",
-   "source": "EU",
-   "identifier": "HORIZON-NEB-2026-01-REGEN-02",
-   "title": "Advancing sustainable maintenance and repair measures for existing buildings",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-NEB-2026-01",
-   "status": "Open",
-   "opening_date": "2026-05-05",
-   "deadline_model": "single-stage",
-   "budget": 10000000,
    "currency": "EUR",
    "deadlines": [
     "2026-12-01"
@@ -3101,6 +2996,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2026-FNLC-CSA-PREP",
+   "source": "EU",
+   "identifier": "EDF-EDIP-P-2026-FNLC-CSA-PREP",
+   "title": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
+   "type": "Grant topic",
+   "programme": "European Defence Fund (EDF)",
+   "call": "EDF-EDIP-P-2026-FNLC-CSA",
+   "status": "Open",
+   "opening_date": "2026-10-15",
+   "deadline_model": "single-stage",
+   "budget": null,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-12-15"
+   ],
+   "next_deadline": "2026-12-15",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363791",
    "source": "US",
    "identifier": "HHS-2027-ACF-OHS-CH-0112",
@@ -3160,27 +3076,6 @@
    ],
    "next_deadline": "2026-12-15",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ISF-2026-TF2-AG-CYBER-DIGITAL",
-   "source": "EU",
-   "identifier": "ISF-2026-TF2-AG-CYBER-DIGITAL",
-   "title": "Digital Investigations",
-   "type": "Grant topic",
-   "programme": "Internal Security Fund (ISF)",
-   "call": "ISF-2026-TF2-AG-CYBER",
-   "status": "Open",
-   "opening_date": "2026-09-15",
-   "deadline_model": "single-stage",
-   "budget": 6200000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "2026-11-26",
    "changed_on": "",
    "change": ""
   },
@@ -5555,6 +5450,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERC-2027-COG",
+   "source": "EU",
+   "identifier": "ERC-2027-COG",
+   "title": "ERC Consolidator Grant",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "ERC-2027-COG",
+   "status": "Open",
+   "opening_date": "2026-09-24",
+   "deadline_model": "single-stage",
+   "budget": 618500000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-01-12"
+   ],
+   "next_deadline": "2027-01-12",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364195",
    "source": "US",
    "identifier": "20270113-CHE",
@@ -5745,27 +5661,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/IMREG-2026-INFOME",
-   "source": "EU",
-   "identifier": "IMREG-2026-INFOME",
-   "title": "Information measures for the EU Cohesion policy for 2026",
-   "type": "Grant topic",
-   "programme": "Information Measures for the EU Cohesion policy (IMREG)",
-   "call": "IMREG-2026-INFOME",
-   "status": "Open",
-   "opening_date": "2026-10-14",
-   "deadline_model": "single-stage",
-   "budget": 3500000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-01-13"
-   ],
-   "next_deadline": "2027-01-13",
-   "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/348260",
    "source": "US",
    "identifier": "23-568",
@@ -5783,27 +5678,6 @@
    ],
    "next_deadline": "2027-01-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-INNOVBUSMOD",
-   "source": "EU",
-   "identifier": "CREA-MEDIA-2027-INNOVBUSMOD",
-   "title": "Innovative tools and business models",
-   "type": "Grant topic",
-   "programme": "Creative Europe Programme (CREA)",
-   "call": "CREA-MEDIA-2027-INNOVBUSMOD",
-   "status": "Open",
-   "opening_date": "2026-09-30",
-   "deadline_model": "single-stage",
-   "budget": 14000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-01-14"
-   ],
-   "next_deadline": "2027-01-14",
-   "first_seen": "2026-11-26",
    "changed_on": "",
    "change": ""
   },
@@ -5888,6 +5762,27 @@
    ],
    "next_deadline": "2027-01-14",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG",
+   "source": "EU",
+   "identifier": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG",
+   "title": "Strengthening EU cybersecurity capacities & capabilities in line with legislative requirements",
+   "type": "Grant topic",
+   "programme": "Digital Europe Programme (DIGITAL)",
+   "call": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11",
+   "status": "Open",
+   "opening_date": "2026-09-01",
+   "deadline_model": "single-stage",
+   "budget": 20000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-01-14"
+   ],
+   "next_deadline": "2027-01-14",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -6060,6 +5955,27 @@
    ],
    "next_deadline": "2027-01-14",
    "first_seen": "2026-11-28",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-01",
+   "source": "EU",
+   "identifier": "HORIZON-NATURE-2027-02-01",
+   "title": "Assessing direct and indirect drivers of biodiversity decline of invertebrates",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-NATURE-2027-02",
+   "status": "Open",
+   "opening_date": "2026-10-13",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-01-14"
+   ],
+   "next_deadline": "2027-01-14",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -9413,28 +9329,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-   "source": "EU",
-   "identifier": "HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-   "title": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships)",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL4-2027-02-two-stage",
-   "status": "Open",
-   "opening_date": "2026-10-13",
-   "deadline_model": "two-stage",
-   "budget": 52500000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-02-02",
-    "2027-09-02"
-   ],
-   "next_deadline": "2027-02-02",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-RAISE-2027-01-01",
    "source": "EU",
    "identifier": "HORIZON-RAISE-2027-01-01",
@@ -11474,6 +11368,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-AMDS",
+   "source": "EU",
+   "identifier": "EDF-EDIP-P-2027-FNLC-CPA-AMDS",
+   "title": "Air and missile defence systems",
+   "type": "Grant topic",
+   "programme": "European Defence Fund (EDF)",
+   "call": "EDF-EDIP-P-2027-FNLC-CPA",
+   "status": "Open",
+   "opening_date": "2026-06-17",
+   "deadline_model": "single-stage",
+   "budget": 150000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-16"
+   ],
+   "next_deadline": "2027-02-16",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-C5ISRS",
    "source": "EU",
    "identifier": "EDF-EDIP-P-2027-FNLC-CPA-C5ISRS",
@@ -11491,6 +11406,27 @@
    ],
    "next_deadline": "2027-02-16",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-GNPS",
+   "source": "EU",
+   "identifier": "EDF-EDIP-P-2027-FNLC-CPA-GNPS",
+   "title": "Ground and naval platforms and systems",
+   "type": "Grant topic",
+   "programme": "European Defence Fund (EDF)",
+   "call": "EDF-EDIP-P-2027-FNLC-CPA",
+   "status": "Open",
+   "opening_date": "2026-06-17",
+   "deadline_model": "single-stage",
+   "budget": 150000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-16"
+   ],
+   "next_deadline": "2027-02-16",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -11533,6 +11469,27 @@
    ],
    "next_deadline": "2027-02-16",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-USI-2027-LS-IRA-CUXS",
+   "source": "EU",
+   "identifier": "EDF-EDIP-USI-2027-LS-IRA-CUXS",
+   "title": "Unmanned systems and counter-unmanned systems",
+   "type": "Grant topic",
+   "programme": "European Defence Fund (EDF)",
+   "call": "EDF-EDIP-USI-2027-LS-IRA",
+   "status": "Open",
+   "opening_date": "2026-06-17",
+   "deadline_model": "single-stage",
+   "budget": 80000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-16"
+   ],
+   "next_deadline": "2027-02-16",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -11999,6 +11956,69 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-06",
+   "source": "EU",
+   "identifier": "HORIZON-HLTH-2027-01-DISEASE-06",
+   "title": "Development of monoclonal antibodies to prevent and treat infections from Flaviviruses",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-HLTH-2027-01",
+   "status": "Open",
+   "opening_date": "2026-10-29",
+   "deadline_model": "single-stage",
+   "budget": 37300000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-17"
+   ],
+   "next_deadline": "2027-02-17",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-07",
+   "source": "EU",
+   "identifier": "HORIZON-HLTH-2027-01-DISEASE-07",
+   "title": "Development of monoclonal antibodies to prevent and treat infections from Filo-, Nairo-, Phenui-, Picorna- and Toga viruses",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-HLTH-2027-01",
+   "status": "Open",
+   "opening_date": "2026-10-29",
+   "deadline_model": "single-stage",
+   "budget": 37300000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-17"
+   ],
+   "next_deadline": "2027-02-17",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-08",
+   "source": "EU",
+   "identifier": "HORIZON-HLTH-2027-01-DISEASE-08",
+   "title": "Development of innovative antimicrobials against pathogens resistant to antimicrobials",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-HLTH-2027-01",
+   "status": "Open",
+   "opening_date": "2026-10-29",
+   "deadline_model": "single-stage",
+   "budget": 44200000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-17"
+   ],
+   "next_deadline": "2027-02-17",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-10",
    "source": "EU",
    "identifier": "HORIZON-HLTH-2027-01-DISEASE-10",
@@ -12016,6 +12036,27 @@
    ],
    "next_deadline": "2027-02-17",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02",
+   "source": "EU",
+   "identifier": "HORIZON-HLTH-2027-01-ENVHLTH-02",
+   "title": "Integrating climate-related exposures into the human exposome and characterising its changes in response to climate change",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-HLTH-2027-01",
+   "status": "Open",
+   "opening_date": "2026-10-29",
+   "deadline_model": "single-stage",
+   "budget": 45000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-17"
+   ],
+   "next_deadline": "2027-02-17",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -12062,6 +12103,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-STAYHLTH-01",
+   "source": "EU",
+   "identifier": "HORIZON-HLTH-2027-01-STAYHLTH-01",
+   "title": "Addressing disabilities through the life course to support independent living and inclusion",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-HLTH-2027-01",
+   "status": "Open",
+   "opening_date": "2026-10-29",
+   "deadline_model": "single-stage",
+   "budget": 39300000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-17"
+   ],
+   "next_deadline": "2027-02-17",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
    "source": "EU",
    "identifier": "HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
@@ -12102,6 +12164,28 @@
    ],
    "next_deadline": "2027-02-17",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-IND-02-two-stage",
+   "source": "EU",
+   "identifier": "HORIZON-HLTH-2027-02-IND-02-two-stage",
+   "title": "Portable and versatile Point-of-care diagnostics",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-HLTH-2027-02-two-stage",
+   "status": "Open",
+   "opening_date": "2026-10-29",
+   "deadline_model": "two-stage",
+   "budget": 39300000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-17",
+    "2027-09-16"
+   ],
+   "next_deadline": "2027-02-17",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -12275,27 +12359,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA",
-   "source": "EU",
-   "identifier": "ERASMUS-EDU-2027-PEX-TEACH-ACA",
-   "title": "Erasmus + Teacher Academies",
-   "type": "Grant topic",
-   "programme": "Erasmus (ERASMUS )",
-   "call": "ERASMUS-EDU-2027-PEX-TEACH-ACA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-09",
-   "deadline_model": "single-stage",
-   "budget": 37500000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-02-23"
-   ],
-   "next_deadline": "2027-02-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363523",
    "source": "US",
    "identifier": "HRSA-27-023",
@@ -12376,69 +12439,6 @@
    ],
    "next_deadline": "2027-02-24",
    "first_seen": "2026-11-25",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-HISTMIGRATION",
-   "source": "EU",
-   "identifier": "CERV-2026-CITIZENS-REM-HISTMIGRATION",
-   "title": "Fostering remembrance of the legacy of colonialism, slavery, and migration, and their impact on contemporary multicultural European societies.",
-   "type": "Grant topic",
-   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
-   "call": "CERV-2026-CITIZENS-REM",
-   "status": "Open",
-   "opening_date": "2026-10-21",
-   "deadline_model": "single-stage",
-   "budget": 28000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-02-24"
-   ],
-   "next_deadline": "2027-02-24",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-HOLOCAUSTJEW",
-   "source": "EU",
-   "identifier": "CERV-2026-CITIZENS-REM-HOLOCAUSTJEW",
-   "title": "Strengthening the remembrance of the Holocaust against Jewish people.",
-   "type": "Grant topic",
-   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
-   "call": "CERV-2026-CITIZENS-REM",
-   "status": "Open",
-   "opening_date": "2026-10-21",
-   "deadline_model": "single-stage",
-   "budget": 28000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-02-24"
-   ],
-   "next_deadline": "2027-02-24",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-TRANSITION",
-   "source": "EU",
-   "identifier": "CERV-2026-CITIZENS-REM-TRANSITION",
-   "title": "Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
-   "type": "Grant topic",
-   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
-   "call": "CERV-2026-CITIZENS-REM",
-   "status": "Open",
-   "opening_date": "2026-10-21",
-   "deadline_model": "single-stage",
-   "budget": 28000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-02-24"
-   ],
-   "next_deadline": "2027-02-24",
-   "first_seen": "",
    "changed_on": "",
    "change": ""
   },
@@ -14379,44 +14379,65 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-02",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01",
    "source": "EU",
-   "identifier": "HORIZON-WIDERA-2027-05-ERA-02",
-   "title": "Pillar II: Talent ecosystems for attractive early research careers",
+   "identifier": "HORIZON-WIDERA-2027-05-ERA-01",
+   "title": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
    "status": "Forthcoming",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
-   "budget": 29000000,
+   "budget": 2000000,
    "currency": "EUR",
    "deadlines": [
     "2027-03-11"
    ],
    "next_deadline": "2027-03-11",
-   "first_seen": "",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
    "source": "EU",
-   "identifier": "HORIZON-WIDERA-2027-05-ERA-03",
-   "title": "Pillar III: Science comes to town 2029",
+   "identifier": "HORIZON-WIDERA-2027-05-ERA-04",
+   "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
    "status": "Forthcoming",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
-   "budget": 6000000,
+   "budget": 2000000,
    "currency": "EUR",
    "deadlines": [
     "2027-03-11"
    ],
    "next_deadline": "2027-03-11",
-   "first_seen": "",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05",
+   "source": "EU",
+   "identifier": "HORIZON-WIDERA-2027-05-ERA-05",
+   "title": "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-WIDERA-2027-05",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-08",
+   "deadline_model": "single-stage",
+   "budget": 3000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-11"
+   ],
+   "next_deadline": "2027-03-11",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -15000,27 +15021,6 @@
    "opening_date": "2026-11-17",
    "deadline_model": "single-stage",
    "budget": 7000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-03-18"
-   ],
-   "next_deadline": "2027-03-18",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
-   "source": "EU",
-   "identifier": "HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
-   "title": "Advanced integrated photonic devices for extended features and ultra-low power consumption (RIA) (Photonics Partnership)",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL4-2027-05",
-   "status": "Open",
-   "opening_date": "2026-11-17",
-   "deadline_model": "single-stage",
-   "budget": 25000000,
    "currency": "EUR",
    "deadlines": [
     "2027-03-18"
@@ -15682,27 +15682,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30",
-   "source": "EU",
-   "identifier": "HORIZON-CL5-2027-02-D3-30",
-   "title": "Advancements in Direct Air Capture",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL5-2027-02",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-03",
-   "deadline_model": "single-stage",
-   "budget": 16000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-03-31"
-   ],
-   "next_deadline": "2027-03-31",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-33",
    "source": "EU",
    "identifier": "HORIZON-CL5-2027-02-D3-33",
@@ -16229,27 +16208,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01",
-   "source": "EU",
-   "identifier": "HORIZON-MSCA-2027-COFUND-01-01",
-   "title": "MSCA COFUND 2027",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-MSCA-2027-COFUND-01",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-08",
-   "deadline_model": "single-stage",
-   "budget": 51320085,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-04-06"
-   ],
-   "next_deadline": "2027-04-06",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-02-01",
    "source": "EU",
    "identifier": "HORIZON-MSCA-2027-COFUND-02-01",
@@ -16377,6 +16335,28 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
+   "source": "EU",
+   "identifier": "HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
+   "title": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL6-2027-01-two-stage",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-04",
+   "deadline_model": "two-stage",
+   "budget": 18000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-08",
+    "2027-09-16"
+   ],
+   "next_deadline": "2027-04-08",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
    "source": "EU",
    "identifier": "HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
@@ -16483,6 +16463,28 @@
    ],
    "next_deadline": "2027-04-08",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-03-two-stage",
+   "source": "EU",
+   "identifier": "HORIZON-MISS-2027-05-SOIL-03-two-stage",
+   "title": "Agroforestry for soil health at landscape level",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-MISS-2027-05-two-stage",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-04",
+   "deadline_model": "two-stage",
+   "budget": 16000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-08",
+    "2027-09-14"
+   ],
+   "next_deadline": "2027-04-08",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -16847,6 +16849,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04",
+   "source": "EU",
+   "identifier": "HORIZON-CL5-2027-03-D5-04",
+   "title": "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL5-2027-03",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-15",
+   "deadline_model": "single-stage",
+   "budget": 13500000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-14"
+   ],
+   "next_deadline": "2027-04-14",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05",
    "source": "EU",
    "identifier": "HORIZON-CL5-2027-03-D5-05",
@@ -16864,6 +16887,27 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
+   "source": "EU",
+   "identifier": "HORIZON-CL5-2027-03-D5-06",
+   "title": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL5-2027-03",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-15",
+   "deadline_model": "single-stage",
+   "budget": 8000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-14"
+   ],
+   "next_deadline": "2027-04-14",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -16910,23 +16954,23 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-15",
    "source": "EU",
-   "identifier": "HORIZON-CL5-2027-03-D5-16",
-   "title": "Autonomous vessels in short sea shipping and inland waterways",
+   "identifier": "HORIZON-CL5-2027-03-D5-15",
+   "title": "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)",
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
    "status": "Forthcoming",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
-   "budget": 15000000,
+   "budget": 2000000,
    "currency": "EUR",
    "deadlines": [
     "2027-04-14"
    ],
    "next_deadline": "2027-04-14",
-   "first_seen": "",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -16963,27 +17007,6 @@
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 20000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-04-14"
-   ],
-   "next_deadline": "2027-04-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-20",
-   "source": "EU",
-   "identifier": "HORIZON-CL5-2027-03-D5-20",
-   "title": "Assessing the effect of airport operations on air quality and noise in nearby communities",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-15",
-   "deadline_model": "single-stage",
-   "budget": 7000000,
    "currency": "EUR",
    "deadlines": [
     "2027-04-14"
@@ -17779,6 +17802,28 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage",
+   "source": "EU",
+   "identifier": "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage",
+   "title": "Open topic on reinvigorating and shielding European democracy",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL2-2027-02-TWO-STAGE",
+   "status": "Forthcoming",
+   "opening_date": "2027-03-02",
+   "deadline_model": "two-stage",
+   "budget": 22000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-04",
+    "2027-09-30"
+   ],
+   "next_deadline": "2027-05-04",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-02-HERITAGE-09-two-stage",
    "source": "EU",
    "identifier": "HORIZON-CL2-2027-02-HERITAGE-09-two-stage",
@@ -18078,6 +18123,48 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-02",
+   "source": "EU",
+   "identifier": "HORIZON-CL6-2027-03-GOVERNANCE-02",
+   "title": "Improving analytical capacity for sustainable competitiveness of the agricultural sector",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL6-2027-03",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-04",
+   "deadline_model": "single-stage",
+   "budget": 6000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-11"
+   ],
+   "next_deadline": "2027-05-11",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-03",
+   "source": "EU",
+   "identifier": "HORIZON-CL6-2027-03-GOVERNANCE-03",
+   "title": "International dimension of the circular bio-based economy: seeking win-win opportunities",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL6-2027-03",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-04",
+   "deadline_model": "single-stage",
+   "budget": 3000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-11"
+   ],
+   "next_deadline": "2027-05-11",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-04",
    "source": "EU",
    "identifier": "HORIZON-CL6-2027-03-GOVERNANCE-04",
@@ -18137,6 +18224,27 @@
    ],
    "next_deadline": "2027-05-11",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-07",
+   "source": "EU",
+   "identifier": "HORIZON-CL6-2027-03-GOVERNANCE-07",
+   "title": "Strengthening strategic advice and synergies between EU and national Research and Innovation agendas and investments",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CL6-2027-03",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-04",
+   "deadline_model": "single-stage",
+   "budget": 4750000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-11"
+   ],
+   "next_deadline": "2027-05-11",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -20179,27 +20287,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FILMSALES",
-   "source": "EU",
-   "identifier": "CREA-MEDIA-2027-FILMSALES",
-   "title": "European Film sales agent",
-   "type": "Grant topic",
-   "programme": "Creative Europe Programme (CREA)",
-   "call": "CREA-MEDIA-2027-FILMSALES",
-   "status": "Forthcoming",
-   "opening_date": "2027-04-29",
-   "deadline_model": "single-stage",
-   "budget": 6000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-06-17"
-   ],
-   "next_deadline": "2027-06-17",
-   "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/359274",
    "source": "US",
    "identifier": "RFA-DC-26-001",
@@ -21529,27 +21616,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-03-WIDENING-01",
-   "source": "EU",
-   "identifier": "HORIZON-WIDERA-2027-03-WIDENING-01",
-   "title": "ERA Fellowships",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-WIDERA-2027-03",
-   "status": "Forthcoming",
-   "opening_date": "2027-04-07",
-   "deadline_model": "single-stage",
-   "budget": 8000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-08"
-   ],
-   "next_deadline": "2027-09-08",
-   "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/362394",
    "source": "US",
    "identifier": "R26AS00017",
@@ -21718,6 +21784,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CID-2027-01-02",
+   "source": "EU",
+   "identifier": "HORIZON-CID-2027-01-02",
+   "title": "R&I in Support of the Clean Industrial Deal: Clean Technologies for Climate Action",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-CID-2027-01",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-12",
+   "deadline_model": "single-stage",
+   "budget": 140000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-09-15"
+   ],
+   "next_deadline": "2027-09-15",
+   "first_seen": "2026-11-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-02-CS-ECCC-01",
    "source": "EU",
    "identifier": "HORIZON-CL3-2027-02-CS-ECCC-01",
@@ -21844,23 +21931,23 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-06",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-05",
    "source": "EU",
-   "identifier": "HORIZON-CL5-2027-05-D4-06",
-   "title": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres",
+   "identifier": "HORIZON-CL5-2027-05-D4-05",
+   "title": "On-site robotic and automated techniques for building renovation and new construction",
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-05",
    "status": "Forthcoming",
    "opening_date": "2027-05-05",
    "deadline_model": "single-stage",
-   "budget": 15750000,
+   "budget": 20250000,
    "currency": "EUR",
    "deadlines": [
     "2027-09-15"
    ],
    "next_deadline": "2027-09-15",
-   "first_seen": "",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -22155,6 +22242,27 @@
    ],
    "next_deadline": "2027-09-16",
    "first_seen": "2026-11-25",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-03",
+   "source": "EU",
+   "identifier": "HORIZON-MISS-2027-02-CANCER-03",
+   "title": "Phase 1 including first-in-human clinical trials to test biomarker-guided medicines or multi-modal treatment interventions for patients with rare or very rare cancers or cancer subtypes",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-MISS-2027-02",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-10",
+   "deadline_model": "single-stage",
+   "budget": 24000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-09-16"
+   ],
+   "next_deadline": "2027-09-16",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -23106,27 +23214,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-03",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-03",
-   "title": "Student and family engagement for developing a culture of democratic/civic participation",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-04",
    "source": "EU",
    "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-04",
@@ -23144,90 +23231,6 @@
    ],
    "next_deadline": "2027-09-23",
    "first_seen": "2026-11-27",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-05",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-05",
-   "title": "Development aid and democratic governance",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-06",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-06",
-   "title": "Identifying user-focused solutions to support news media freedom",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-07",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-07",
-   "title": "The role of private companies in democracy",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 8000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-08",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-DEMOCRACY-08",
-   "title": "Global Human Rights and EU values",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
    "changed_on": "",
    "change": ""
   },
@@ -23379,48 +23382,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-HERITAGE-08",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-HERITAGE-08",
-   "title": "Safeguarding & transmission of intangible cultural heritage",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-01",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-TRANSFO-01",
-   "title": "Impact of access to nature-positive environments in promoting social cohesion and reducing inequalities in urban and peri-urban settings",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-02",
    "source": "EU",
    "identifier": "HORIZON-CL2-2027-01-TRANSFO-02",
@@ -23446,27 +23407,6 @@
    "source": "EU",
    "identifier": "HORIZON-CL2-2027-01-TRANSFO-03",
    "title": "Rethinking sustainable competitiveness beyond traditional perspectives: role and contribution of the Social Economy",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-04",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-TRANSFO-04",
-   "title": "The impact of EU labour mobility on the Member States of the EU",
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL2-2027-01",
@@ -23537,27 +23477,6 @@
    "opening_date": "2027-05-13",
    "deadline_model": "single-stage",
    "budget": 12000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-09-23"
-   ],
-   "next_deadline": "2027-09-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-TRANSFO-08",
-   "source": "EU",
-   "identifier": "HORIZON-CL2-2027-01-TRANSFO-08",
-   "title": "Scaling and deploying innovations in migration management",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL2-2027-01",
-   "status": "Forthcoming",
-   "opening_date": "2027-05-13",
-   "deadline_model": "single-stage",
-   "budget": 15000000,
    "currency": "EUR",
    "deadlines": [
     "2027-09-23"
@@ -24534,65 +24453,23 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-04",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-05",
    "source": "EU",
-   "identifier": "HORIZON-CL5-2027-06-D6-04",
-   "title": "Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
+   "identifier": "HORIZON-CL5-2027-06-D6-05",
+   "title": "European CCAM knowledge hub and tools for safe and scalable deployment (CCAM Partnership)",
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-06",
    "status": "Forthcoming",
    "opening_date": "2027-06-03",
    "deadline_model": "single-stage",
-   "budget": 5500000,
+   "budget": 4000000,
    "currency": "EUR",
    "deadlines": [
     "2027-10-07"
    ],
    "next_deadline": "2027-10-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-08",
-   "source": "EU",
-   "identifier": "HORIZON-CL5-2027-06-D6-08",
-   "title": "Enhancing Mobility for All: affordable, reliable, and accessible multimodal transport for inclusive rural and urban connectivity – Societal Readiness pilot",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL5-2027-06",
-   "status": "Forthcoming",
-   "opening_date": "2027-06-03",
-   "deadline_model": "single-stage",
-   "budget": 21000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-10-07"
-   ],
-   "next_deadline": "2027-10-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-11",
-   "source": "EU",
-   "identifier": "HORIZON-CL5-2027-06-D6-11",
-   "title": "Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-CL5-2027-06",
-   "status": "Forthcoming",
-   "opening_date": "2027-06-03",
-   "deadline_model": "single-stage",
-   "budget": 5000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-10-07"
-   ],
-   "next_deadline": "2027-10-07",
-   "first_seen": "",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
@@ -27449,6 +27326,27 @@
    ],
    "next_deadline": "2027-12-01",
    "first_seen": "2026-11-26",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-04",
+   "source": "EU",
+   "identifier": "HORIZON-NEB-2027-01-REGEN-04",
+   "title": "Enabling environments for a sustainable and circular construction sector",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-NEB-2027-01",
+   "status": "Forthcoming",
+   "opening_date": "2027-05-05",
+   "deadline_model": "single-stage",
+   "budget": 9000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-12-01"
+   ],
+   "next_deadline": "2027-12-01",
+   "first_seen": "2026-11-29",
    "changed_on": "",
    "change": ""
   },
