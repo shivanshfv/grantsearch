@@ -1,111 +1,6 @@
 {
- "generated_at": "2026-12-03T05:31:44Z",
+ "generated_at": "2026-12-04T05:23:55Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15482",
-   "source": "EU",
-   "identifier": "HORIZON-MISS-2025-CIT-SGA",
-   "title": "NetZeroCities ECT2: Enabling City Transformation 2",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-08-31",
-   "deadline_model": "single-stage",
-   "budget": 8000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-03"
-   ],
-   "next_deadline": "2026-12-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363747",
-   "source": "US",
-   "identifier": "NNH25ZDA001N-TCAN",
-   "title": "ROSES 2025: D.4 Theoretical and Computational Astrophysics Networks",
-   "type": "Cooperative Agreement",
-   "programme": "National Aeronautics and Space Administration (NASA)",
-   "call": "NASA Headquarters",
-   "status": "Open",
-   "opening_date": "2026-08-31",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-03"
-   ],
-   "next_deadline": "2026-12-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/356724",
-   "source": "US",
-   "identifier": "PAR-24-295",
-   "title": "Emerging Global Leader Award (K43 Independent Clinical Trial Required)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2024-10-15",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-03"
-   ],
-   "next_deadline": "2026-12-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/356723",
-   "source": "US",
-   "identifier": "PAR-24-296",
-   "title": "Emerging Global Leader Award (K43 Independent Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2024-10-15",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-03"
-   ],
-   "next_deadline": "2026-12-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363846",
-   "source": "US",
-   "identifier": "USDA-NIFA-HSI-011903",
-   "title": "Hispanic-Serving Institutions Education Grants Program",
-   "type": "Grant",
-   "programme": "Department of Agriculture (USDA)",
-   "call": "National Institute of Food and Agriculture",
-   "status": "Open",
-   "opening_date": "2026-09-10",
-   "deadline_model": "",
-   "budget": 30600000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-03"
-   ],
-   "next_deadline": "2026-12-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://www.grants.gov/search-results-detail/348375",
    "source": "US",
@@ -737,27 +632,6 @@
    "change": ""
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
-   "source": "EU",
-   "identifier": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "type": "Grant topic",
-   "programme": "EU Bodies and Agencies (EUBA)",
-   "call": "EUBA-EFSA-2026-PLANTS-02",
-   "status": "Open",
-   "opening_date": "2026-10-06",
-   "deadline_model": "single-stage",
-   "budget": 500000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
    "source": "EU",
    "identifier": "EuropeAid/187862/DD/ACT/Multi",
@@ -922,6 +796,48 @@
    ],
    "next_deadline": "2026-12-09",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
+   "source": "EU",
+   "identifier": "EUBA-EFSA-2026-PLANTS-02",
+   "title": "Database on alternatives to pesticides (emergency authorisations)",
+   "type": "Grant topic",
+   "programme": "EU Bodies and Agencies (EUBA)",
+   "call": "EUBA-EFSA-2026-PLANTS-02",
+   "status": "Open",
+   "opening_date": "2026-10-06",
+   "deadline_model": "single-stage",
+   "budget": 500000,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-12-09"
+   ],
+   "next_deadline": "2026-12-09",
+   "first_seen": "2026-12-03",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2026-12-08 -> 2026-12-09"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364342",
+   "source": "US",
+   "identifier": "O-BJA-2026-172834",
+   "title": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)",
+   "type": "Grant",
+   "programme": "Department of Justice (USDOJ)",
+   "call": "Bureau of Justice Assistance",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2026-12-09"
+   ],
+   "next_deadline": "2026-12-09",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -3256,6 +3172,27 @@
    ],
    "next_deadline": "2027-01-07",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364340",
+   "source": "US",
+   "identifier": "NHTSA-693JJ927R000014-FY27",
+   "title": "Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Transportation (DOT)",
+   "call": "National Highway Traffic Safety Administration",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": 2000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-07"
+   ],
+   "next_deadline": "2027-01-07",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -5914,27 +5851,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/362278",
-   "source": "US",
-   "identifier": "PAR-27-029",
-   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-11-25",
-   "deadline_model": "estimated",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-25"
-   ],
-   "next_deadline": "2027-01-25",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/362722",
    "source": "US",
    "identifier": "PAR-27-105",
@@ -6377,6 +6293,27 @@
    ],
    "next_deadline": "2027-01-26",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/356204",
+   "source": "US",
+   "identifier": "RFA-NS-28-016",
+   "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": 11250000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-26"
+   ],
+   "next_deadline": "2027-01-26",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -7033,27 +6970,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363783",
-   "source": "US",
-   "identifier": "RFA-OH-27-078",
-   "title": "NIOSH Mentored Research Scientist Development Award (K01)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-11-30",
-   "deadline_model": "estimated",
-   "budget": 500000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-29"
-   ],
-   "next_deadline": "2027-01-29",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363036",
    "source": "US",
    "identifier": "RFA-DK-28-312",
@@ -7574,69 +7490,6 @@
    "opening_date": "2026-11-03",
    "deadline_model": "",
    "budget": 5200000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-01"
-   ],
-   "next_deadline": "2027-02-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363232",
-   "source": "US",
-   "identifier": "RFA-OH-27-045",
-   "title": "NIOSH Miner Safety and Health Training Program - Western United States – U60",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-01",
-   "deadline_model": "estimated",
-   "budget": 2500000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-01"
-   ],
-   "next_deadline": "2027-02-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363281",
-   "source": "US",
-   "identifier": "RFA-OH-27-048",
-   "title": "Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-01",
-   "deadline_model": "estimated",
-   "budget": 5500000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-01"
-   ],
-   "next_deadline": "2027-02-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363431",
-   "source": "US",
-   "identifier": "RFA-OH-27-050",
-   "title": "State Occupational Safety and Health Surveillance Program (U60)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-01",
-   "deadline_model": "estimated",
-   "budget": 40000000,
    "currency": "USD",
    "deadlines": [
     "2027-02-01"
@@ -8216,6 +8069,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364333",
+   "source": "US",
+   "identifier": "PAS-MOROCCO-FY27-01",
+   "title": "English Speakers Job Fair – Third Edition",
+   "type": "Cooperative Agreement",
+   "programme": "Department of State (DOS)",
+   "call": "U.S. Mission to Morocco",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": 25000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-02"
+   ],
+   "next_deadline": "2027-02-02",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/328573",
    "source": "US",
    "identifier": "PD-20-1260",
@@ -8605,27 +8479,6 @@
    "opening_date": "2024-12-05",
    "deadline_model": "",
    "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-03"
-   ],
-   "next_deadline": "2027-02-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363878",
-   "source": "US",
-   "identifier": "PDR-2600-DC-0006",
-   "title": "FY2026/2027 Community Compass Technical Assistance and Capacity Building Program Notice of Funding Opportunity",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Housing and Urban Development (HUD)",
-   "call": "Department of Housing and Urban Development",
-   "status": "Forthcoming",
-   "opening_date": "2026-11-05",
-   "deadline_model": "estimated",
-   "budget": 115640000,
    "currency": "USD",
    "deadlines": [
     "2027-02-03"
@@ -10549,27 +10402,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/362101",
-   "source": "US",
-   "identifier": "PAR-28-011",
-   "title": "Feasibility Studies to Inform the Design of Future Clinical Trials",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-11-24",
-   "deadline_model": "estimated",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-16"
-   ],
-   "next_deadline": "2027-02-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/362666",
    "source": "US",
    "identifier": "PAR-28-028",
@@ -10602,69 +10434,6 @@
    "opening_date": "2026-12-16",
    "deadline_model": "estimated",
    "budget": 3000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-16"
-   ],
-   "next_deadline": "2027-02-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363327",
-   "source": "US",
-   "identifier": "RFA-OH-27-033",
-   "title": "NIOSH Exploratory/Developmental Grant Program (R21)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-16",
-   "deadline_model": "estimated",
-   "budget": 3000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-16"
-   ],
-   "next_deadline": "2027-02-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363292",
-   "source": "US",
-   "identifier": "RFA-OH-27-044",
-   "title": "NIOSH Robotics and Intelligent Mining Technology and Workplace Safety Research (U60)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-14",
-   "deadline_model": "estimated",
-   "budget": 10000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-16"
-   ],
-   "next_deadline": "2027-02-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363299",
-   "source": "US",
-   "identifier": "RFA-OH-27-056",
-   "title": "NIOSH Small Research Grant Program (R03)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-17",
-   "deadline_model": "estimated",
-   "budget": 2000000,
    "currency": "USD",
    "deadlines": [
     "2027-02-16"
@@ -11667,48 +11436,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363369",
-   "source": "US",
-   "identifier": "RFA-OH-27-049",
-   "title": "NIOSH Centers of Excellence for Total Worker Health® (U19)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-16",
-   "deadline_model": "estimated",
-   "budget": 58500000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-26"
-   ],
-   "next_deadline": "2027-02-26",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364331",
-   "source": "US",
-   "identifier": "2028ENDTOENDTEST",
-   "title": "testing the grant submission process from start to finish",
-   "type": "Grant",
-   "programme": "National Endowment for the Arts (NEA)",
-   "call": "National Endowment for the Arts",
-   "status": "Open",
-   "opening_date": "2026-12-02",
-   "deadline_model": "",
-   "budget": 650000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-28"
-   ],
-   "next_deadline": "2027-02-28",
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/364322",
    "source": "US",
    "identifier": "DOT-OST-27-A933-001",
@@ -12110,27 +11837,6 @@
    "change": "Status: Forthcoming -> Open"
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363222",
-   "source": "US",
-   "identifier": "HHS-2027-ACF-ECD-TH-0003",
-   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Administration for Children and Families",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-01",
-   "deadline_model": "estimated",
-   "budget": 9000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-03-02"
-   ],
-   "next_deadline": "2027-03-02",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/364312",
    "source": "US",
    "identifier": "HHS-2027-ACF-OHS-CI-0025",
@@ -12215,6 +11921,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364341",
+   "source": "US",
+   "identifier": "27-503",
+   "title": "Accelerated Bachelor's to PhD (AccelPhD)",
+   "type": "Grant",
+   "programme": "U.S. National Science Foundation (NSF)",
+   "call": "U.S. National Science Foundation",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": 50000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-03"
+   ],
+   "next_deadline": "2027-03-03",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364113",
    "source": "US",
    "identifier": "HHS-2027-ACL-AOA-ADPI-0008",
@@ -12255,48 +11982,6 @@
    "first_seen": "",
    "changed_on": "2026-12-01",
    "change": "Status: Forthcoming -> Open"
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363189",
-   "source": "US",
-   "identifier": "RFA-OH-27-034",
-   "title": "NIOSH National Center of Excellence for the Prevention of Childhood Agricultural Injury (U54)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-04",
-   "deadline_model": "estimated",
-   "budget": 8000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-03-03"
-   ],
-   "next_deadline": "2027-03-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363195",
-   "source": "US",
-   "identifier": "RFA-OH-27-047",
-   "title": "NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-04",
-   "deadline_model": "estimated",
-   "budget": 110000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-03-03"
-   ],
-   "next_deadline": "2027-03-03",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364255",
@@ -12698,6 +12383,48 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363281",
+   "source": "US",
+   "identifier": "RFA-OH-27-048",
+   "title": "Continuation and Expansion of the National Mesothelioma Virtual Bank for Translational Research (U24)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-04",
+   "deadline_model": "estimated",
+   "budget": 5500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-04"
+   ],
+   "next_deadline": "2027-03-04",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-01 -> 2027-03-04"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363222",
+   "source": "US",
+   "identifier": "HHS-2027-ACF-ECD-TH-0003",
+   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Administration for Children and Families",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": 9000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-05"
+   ],
+   "next_deadline": "2027-03-05",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-03-02 -> 2027-03-05; Status: Forthcoming -> Open"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364156",
    "source": "US",
    "identifier": "HHS-2027-ACL-AOA-LMRC-0019",
@@ -13032,6 +12759,174 @@
    "first_seen": "",
    "changed_on": "2026-12-03",
    "change": "Deadline: 2026-12-15 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363189",
+   "source": "US",
+   "identifier": "RFA-OH-27-034",
+   "title": "NIOSH National Center of Excellence for the Prevention of Childhood Agricultural Injury (U54)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 8000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-03-03 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363292",
+   "source": "US",
+   "identifier": "RFA-OH-27-044",
+   "title": "NIOSH Robotics and Intelligent Mining Technology and Workplace Safety Research (U60)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-16 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363232",
+   "source": "US",
+   "identifier": "RFA-OH-27-045",
+   "title": "NIOSH Miner Safety and Health Training Program - Western United States – U60",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 2500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-01 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363195",
+   "source": "US",
+   "identifier": "RFA-OH-27-047",
+   "title": "NIOSH Centers for Agriculture, Forestry, and Fishing Safety and Health (U54)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 110000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-03-03 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363369",
+   "source": "US",
+   "identifier": "RFA-OH-27-049",
+   "title": "NIOSH Centers of Excellence for Total Worker Health® (U19)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 58500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-26 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363431",
+   "source": "US",
+   "identifier": "RFA-OH-27-050",
+   "title": "State Occupational Safety and Health Surveillance Program (U60)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 40000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-01 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363299",
+   "source": "US",
+   "identifier": "RFA-OH-27-056",
+   "title": "NIOSH Small Research Grant Program (R03)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 2000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-16 -> 2027-03-08"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363783",
+   "source": "US",
+   "identifier": "RFA-OH-27-078",
+   "title": "NIOSH Mentored Research Scientist Development Award (K01)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-05",
+   "deadline_model": "estimated",
+   "budget": 500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-01-29 -> 2027-03-08"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PCOOP-ENGO",
@@ -14296,27 +14191,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363687",
-   "source": "US",
-   "identifier": "HRSA-27-043",
-   "title": "Rural Communities Opioid Response Program - Child and Adolescent Behavioral Health",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2027-01-22",
-   "deadline_model": "estimated",
-   "budget": 9000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-03-23"
-   ],
-   "next_deadline": "2027-03-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363581",
    "source": "US",
    "identifier": "HRSA-27-048",
@@ -14504,6 +14378,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363878",
+   "source": "US",
+   "identifier": "PDR-2600-DC-0006",
+   "title": "FY2026/2027 Community Compass Technical Assistance and Capacity Building Program Notice of Funding Opportunity",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Housing and Urban Development (HUD)",
+   "call": "Department of Housing and Urban Development",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-26",
+   "deadline_model": "estimated",
+   "budget": 118640000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-29"
+   ],
+   "next_deadline": "2027-03-29",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-03 -> 2027-03-29"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/324456",
@@ -15380,27 +15275,6 @@
    "deadline_model": "single-stage",
    "budget": 51320085,
    "currency": "EUR",
-   "deadlines": [
-    "2027-04-06"
-   ],
-   "next_deadline": "2027-04-06",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363601",
-   "source": "US",
-   "identifier": "HRSA-27-042",
-   "title": "Rural Communities Opioid Response Program - Community Systems Development",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2027-02-05",
-   "deadline_model": "estimated",
-   "budget": 3000000,
-   "currency": "USD",
    "deadlines": [
     "2027-04-06"
    ],
@@ -16601,6 +16475,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364332",
+   "source": "US",
+   "identifier": "NNH26ZTR001N-27NIAC-A3",
+   "title": "NASA Innovative Advanced Concepts (NIAC) Phase III",
+   "type": "Grant",
+   "programme": "National Aeronautics and Space Administration (NASA)",
+   "call": "NASA Headquarters",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363313",
    "source": "US",
    "identifier": "CDC-RFA-DD-27-0028",
@@ -17619,6 +17514,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363687",
+   "source": "US",
+   "identifier": "HRSA-27-043",
+   "title": "Rural Communities Opioid Response Program - Child, Adolescent, and Family Behavioral Health",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Forthcoming",
+   "opening_date": "2027-03-15",
+   "deadline_model": "estimated",
+   "budget": 9000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-05-14"
+   ],
+   "next_deadline": "2027-05-14",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-03-23 -> 2027-05-14"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364112",
    "source": "US",
    "identifier": "HHS-2027-ACL-AOA-ABRC-0012",
@@ -18042,13 +17958,13 @@
    "url": "https://www.grants.gov/search-results-detail/362575",
    "source": "US",
    "identifier": "PAR-28-025",
-   "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program",
+   "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
    "type": "Grant",
    "programme": "Department of Health and Human Services (HHS)",
    "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2027-03-25",
-   "deadline_model": "estimated",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
    "budget": null,
    "currency": "USD",
    "deadlines": [
@@ -18056,8 +17972,8 @@
    ],
    "next_deadline": "2027-05-25",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-04",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/363939",
@@ -18373,6 +18289,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363601",
+   "source": "US",
+   "identifier": "HRSA-27-042",
+   "title": "Rural Communities Opioid Response Program - Behavioral Health Network Advancement",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Forthcoming",
+   "opening_date": "2027-03-29",
+   "deadline_model": "estimated",
+   "budget": 3000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-05-28"
+   ],
+   "next_deadline": "2027-05-28",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-04-06 -> 2027-05-28"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364232",
@@ -18707,6 +18644,48 @@
    ],
    "next_deadline": "2027-06-01",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364338",
+   "source": "US",
+   "identifier": "RFA-CA-28-009",
+   "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Forthcoming",
+   "opening_date": "2027-03-01",
+   "deadline_model": "estimated",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-01"
+   ],
+   "next_deadline": "2027-06-01",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364339",
+   "source": "US",
+   "identifier": "RFA-CA-28-010",
+   "title": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Forthcoming",
+   "opening_date": "2027-03-01",
+   "deadline_model": "estimated",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-01"
+   ],
+   "next_deadline": "2027-06-01",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -19553,6 +19532,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363327",
+   "source": "US",
+   "identifier": "RFA-OH-27-033",
+   "title": "NIOSH Exploratory/Developmental Grant Program (R21)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control and Prevention - ERA",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-15",
+   "deadline_model": "estimated",
+   "budget": 3000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-16"
+   ],
+   "next_deadline": "2027-06-16",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-16 -> 2027-06-16"
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FILMSALES",
    "source": "EU",
    "identifier": "CREA-MEDIA-2027-FILMSALES",
@@ -20054,6 +20054,27 @@
    ],
    "next_deadline": "2027-07-09",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364337",
+   "source": "US",
+   "identifier": "PAR-28-078",
+   "title": "Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Forthcoming",
+   "opening_date": "2027-05-10",
+   "deadline_model": "estimated",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-07-10"
+   ],
+   "next_deadline": "2027-07-10",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -28528,6 +28549,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/362278",
+   "source": "US",
+   "identifier": "PAR-28-018",
+   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2028-01-25"
+   ],
+   "next_deadline": "2028-01-25",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-01-25 -> 2028-01-25; Status: Forthcoming -> Open"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363863",
    "source": "US",
    "identifier": "PAR-28-050",
@@ -28713,6 +28755,27 @@
    ],
    "next_deadline": "2028-01-31",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364308",
+   "source": "US",
+   "identifier": "DFOP0020022",
+   "title": "Port of Colombo Digitalization Project",
+   "type": "Cooperative Agreement",
+   "programme": "Department of State (DOS)",
+   "call": "Bureau of South and Central Asian Affairs",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2028-02-01"
+   ],
+   "next_deadline": "2028-02-01",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -31153,6 +31216,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/359827",
+   "source": "US",
+   "identifier": "PAR-28-030",
+   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-05-25"
+   ],
+   "next_deadline": "2029-05-25",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360869",
    "source": "US",
    "identifier": "PAR-28-090",
@@ -31552,6 +31636,48 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/361426",
+   "source": "US",
+   "identifier": "PAR-28-067",
+   "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-09-25"
+   ],
+   "next_deadline": "2029-09-25",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361394",
+   "source": "US",
+   "identifier": "PAR-28-068",
+   "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-09-25"
+   ],
+   "next_deadline": "2029-09-25",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/361322",
    "source": "US",
    "identifier": "PAR-27-003",
@@ -31611,6 +31737,48 @@
    ],
    "next_deadline": "2029-09-30",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361370",
+   "source": "US",
+   "identifier": "PAR-28-053",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-10-01"
+   ],
+   "next_deadline": "2029-10-01",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361369",
+   "source": "US",
+   "identifier": "PAR-28-054",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-10-01"
+   ],
+   "next_deadline": "2029-10-01",
+   "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
   },
@@ -31804,6 +31972,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/360646",
+   "source": "US",
+   "identifier": "PAR-28-066",
+   "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2030-01-25"
+   ],
+   "next_deadline": "2030-01-25",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360012",
    "source": "US",
    "identifier": "W911QY25R0023",
@@ -31823,6 +32012,48 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/360639",
+   "source": "US",
+   "identifier": "PA-28-023",
+   "title": "Research Council of Finland (RCF) – National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2030-03-05"
+   ],
+   "next_deadline": "2030-03-05",
+   "first_seen": "2026-12-04",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362101",
+   "source": "US",
+   "identifier": "PAR-28-011",
+   "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2030-03-16"
+   ],
+   "next_deadline": "2030-03-16",
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2027-02-16 -> 2030-03-16; Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/359236",
