@@ -1,152 +1,26 @@
 {
- "generated_at": "2026-12-04T05:23:55Z",
+ "generated_at": "2026-12-05T05:22:45Z",
  "calls": [
   {
-   "url": "https://www.grants.gov/search-results-detail/348375",
+   "url": "https://www.grants.gov/search-results-detail/356620",
    "source": "US",
-   "identifier": "23-595",
-   "title": "Centers of Research Excellence in Science and Technology (CREST)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2023-05-25",
-   "deadline_model": "",
-   "budget": 8000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-04"
-   ],
-   "next_deadline": "2026-12-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16301",
-   "source": "EU",
-   "identifier": "CREA-CULT-2025-COOP-UA-1",
-   "title": "ZMINA:Resilience. Second call for co-creation funding of international cooperation projects",
-   "type": "Cascade funding call",
-   "programme": "Creative Europe Programme (CREA)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-05",
-   "deadline_model": "single-stage",
-   "budget": 187500,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-04"
-   ],
-   "next_deadline": "2026-12-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364176",
-   "source": "US",
-   "identifier": "G27AS00166",
-   "title": "Cooperative Agreement for affiliated Partner with the Great Rivers Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-10-30",
-   "deadline_model": "",
-   "budget": 350000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-04"
-   ],
-   "next_deadline": "2026-12-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363759",
-   "source": "US",
-   "identifier": "NNH25ZDA001N-CRYO",
-   "title": "ROSES 2025: A.16 Cryosphere",
-   "type": "Cooperative Agreement",
-   "programme": "National Aeronautics and Space Administration (NASA)",
-   "call": "NASA Headquarters",
-   "status": "Open",
-   "opening_date": "2026-09-01",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-04"
-   ],
-   "next_deadline": "2026-12-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363734",
-   "source": "US",
-   "identifier": "NNH26ZDA016C",
-   "title": "Solar System Exploration Research Virtual Institute Cooperative Agreement Notice-5 (SSERVI CAN-5)",
-   "type": "Cooperative Agreement",
-   "programme": "National Aeronautics and Space Administration (NASA)",
-   "call": "NASA Headquarters",
-   "status": "Open",
-   "opening_date": "2026-09-01",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-04"
-   ],
-   "next_deadline": "2026-12-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/355439",
-   "source": "US",
-   "identifier": "RFA-OD-24-011",
-   "title": "NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed)",
+   "identifier": "PAR-25-020",
+   "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
    "type": "Grant",
    "programme": "Department of Health and Human Services (HHS)",
    "call": "National Institutes of Health",
    "status": "Open",
-   "opening_date": "2024-07-17",
+   "opening_date": "2024-10-02",
    "deadline_model": "",
    "budget": null,
    "currency": "USD",
    "deadlines": [
-    "2026-12-04"
+    "2026-12-05"
    ],
-   "next_deadline": "2026-12-04",
+   "next_deadline": "2026-12-05",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361876",
-   "source": "US",
-   "identifier": "USDA-AMS-TM-SCMP-G-26-0020",
-   "title": "Specialty Crop Multi-State Grant Program 2026",
-   "type": "Grant",
-   "programme": "Department of Agriculture (USDA)",
-   "call": "Agricultural Marketing Service",
-   "status": "Open",
-   "opening_date": "2026-04-13",
-   "deadline_model": "",
-   "budget": 14300000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-04"
-   ],
-   "next_deadline": "2026-12-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-05",
+   "change": "Deadline: 2027-09-29 -> 2026-12-05"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364240",
@@ -1647,6 +1521,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364348",
+   "source": "US",
+   "identifier": "O-OJJDP-2026-172835",
+   "title": "OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Justice (USDOJ)",
+   "call": "Office of Juvenile Justice Delinquency Prevention ",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 3600000,
+   "currency": "USD",
+   "deadlines": [
+    "2026-12-15"
+   ],
+   "next_deadline": "2026-12-15",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/302271",
    "source": "US",
    "identifier": "PD-18-1269",
@@ -2185,27 +2080,6 @@
    "deadline_model": "single-stage",
    "budget": 20000,
    "currency": "EUR",
-   "deadlines": [
-    "2026-12-29"
-   ],
-   "next_deadline": "2026-12-29",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364134",
-   "source": "US",
-   "identifier": "HHS-2027-ACF-ORR-ZU-0045",
-   "title": "Residential Services for Unaccompanied Alien Children",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Administration for Children and Families - ORR",
-   "status": "Open",
-   "opening_date": "2026-10-30",
-   "deadline_model": "",
-   "budget": 280000000,
-   "currency": "USD",
    "deadlines": [
     "2026-12-29"
    ],
@@ -2945,6 +2819,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364134",
+   "source": "US",
+   "identifier": "HHS-2027-ACF-ORR-ZU-0045",
+   "title": "Residential Services for Unaccompanied Alien Children",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Administration for Children and Families - ORR",
+   "status": "Open",
+   "opening_date": "2026-10-30",
+   "deadline_model": "",
+   "budget": 280000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-04"
+   ],
+   "next_deadline": "2027-01-04",
+   "first_seen": "",
+   "changed_on": "2026-12-05",
+   "change": "Deadline: 2026-12-29 -> 2027-01-04"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364006",
    "source": "US",
    "identifier": "USDA-AMS-TM-DBI-G-26-0011",
@@ -3061,27 +2956,6 @@
    "opening_date": "2026-11-05",
    "deadline_model": "",
    "budget": 40000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-05"
-   ],
-   "next_deadline": "2027-01-05",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363861",
-   "source": "US",
-   "identifier": "RFA-ES-27-009",
-   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-04",
-   "deadline_model": "estimated",
-   "budget": 15000000,
    "currency": "USD",
    "deadlines": [
     "2027-01-05"
@@ -3655,6 +3529,27 @@
    ],
    "next_deadline": "2027-01-08",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364343",
+   "source": "US",
+   "identifier": "PDS-TUNIS-FY2027-01",
+   "title": "Annual Program Statement (APS) for Fiscal Year 2027",
+   "type": "Cooperative Agreement",
+   "programme": "Department of State (DOS)",
+   "call": "U.S. Mission to Tunisia",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 200000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-08"
+   ],
+   "next_deadline": "2027-01-08",
+   "first_seen": "2026-12-05",
    "changed_on": "",
    "change": ""
   },
@@ -6697,27 +6592,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/353055",
-   "source": "US",
-   "identifier": "RFA-NS-24-031",
-   "title": "BRAIN Initiative: Preclinical Proof of Concept for Novel Recording and Modulation Technologies in the Human CNS (R18 - Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2024-03-19",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-28"
-   ],
-   "next_deadline": "2027-01-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363840",
    "source": "US",
    "identifier": "RFA-NS-28-006",
@@ -7142,6 +7016,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364347",
+   "source": "US",
+   "identifier": "27-504",
+   "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+   "type": "Grant",
+   "programme": "U.S. National Science Foundation (NSF)",
+   "call": "U.S. National Science Foundation",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 40000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-01"
+   ],
+   "next_deadline": "2027-02-01",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12743",
    "source": "EU",
    "identifier": "CERV-2024-CITIZENS-VALUES",
@@ -7161,6 +7056,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364308",
+   "source": "US",
+   "identifier": "DFOP0020022",
+   "title": "Port of Colombo Digitalization Project",
+   "type": "Cooperative Agreement",
+   "programme": "Department of State (DOS)",
+   "call": "Bureau of South and Central Asian Affairs",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-01"
+   ],
+   "next_deadline": "2027-02-01",
+   "first_seen": "2026-12-04",
+   "changed_on": "2026-12-05",
+   "change": "Deadline: 2028-02-01 -> 2027-02-01"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364196",
@@ -8174,6 +8090,69 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364344",
+   "source": "US",
+   "identifier": "EPA-OA-OASES-26-11",
+   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+   "type": "Cooperative Agreement",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-03"
+   ],
+   "next_deadline": "2027-02-03",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364345",
+   "source": "US",
+   "identifier": "EPA-OA-OASES-26-12",
+   "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
+   "type": "Grant",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 6600000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-03"
+   ],
+   "next_deadline": "2027-02-03",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364346",
+   "source": "US",
+   "identifier": "EPA-OA-OASES-26-13",
+   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+   "type": "Grant",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 2000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-03"
+   ],
+   "next_deadline": "2027-02-03",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR",
    "source": "EU",
    "identifier": "ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR",
@@ -8487,6 +8466,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363861",
+   "source": "US",
+   "identifier": "RFA-ES-27-009",
+   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 15000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-03"
+   ],
+   "next_deadline": "2027-02-03",
+   "first_seen": "",
+   "changed_on": "2026-12-05",
+   "change": "Deadline: 2027-01-05 -> 2027-02-03; Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364214",
@@ -10942,27 +10942,6 @@
    "opening_date": "2026-11-17",
    "deadline_model": "estimated",
    "budget": 5000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-23"
-   ],
-   "next_deadline": "2027-02-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362108",
-   "source": "US",
-   "identifier": "PAR-28-010",
-   "title": "NIH Pragmatic Trials Conducted in Health Care Systems",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-11-24",
-   "deadline_model": "estimated",
-   "budget": null,
    "currency": "USD",
    "deadlines": [
     "2027-02-23"
@@ -15589,6 +15568,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364241",
+   "source": "US",
+   "identifier": "AC-12-04-2026",
+   "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants",
+   "type": "Grant",
+   "programme": "AmeriCorps (AC)",
+   "call": "AmeriCorps",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-04-09"
+   ],
+   "next_deadline": "2027-04-09",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363906",
    "source": "US",
    "identifier": "N0001426SF002",
@@ -18480,27 +18480,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363660",
-   "source": "US",
-   "identifier": "DFOP0019410",
-   "title": "U.S.-Africa Strategic Investment Program",
-   "type": "Cooperative Agreement",
-   "programme": "Department of State (DOS)",
-   "call": "Bureau of African Affairs",
-   "status": "Open",
-   "opening_date": "2026-08-19",
-   "deadline_model": "",
-   "budget": 500000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-05-31"
-   ],
-   "next_deadline": "2027-05-31",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363976",
    "source": "US",
    "identifier": "HHS-2027-ACL-AOA-LRLI-0007",
@@ -18743,27 +18722,6 @@
    "opening_date": "2027-02-01",
    "deadline_model": "estimated",
    "budget": 1600000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-06-01"
-   ],
-   "next_deadline": "2027-06-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361448",
-   "source": "US",
-   "identifier": "RFA-MH-28-100",
-   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2027-02-01",
-   "deadline_model": "estimated",
-   "budget": null,
    "currency": "USD",
    "deadlines": [
     "2027-06-01"
@@ -23588,27 +23546,6 @@
     "2027-09-28"
    ],
    "next_deadline": "2027-09-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/356620",
-   "source": "US",
-   "identifier": "PAR-25-020",
-   "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2024-10-02",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-09-29"
-   ],
-   "next_deadline": "2027-09-29",
    "first_seen": "",
    "changed_on": "",
    "change": ""
@@ -28759,27 +28696,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/364308",
-   "source": "US",
-   "identifier": "DFOP0020022",
-   "title": "Port of Colombo Digitalization Project",
-   "type": "Cooperative Agreement",
-   "programme": "Department of State (DOS)",
-   "call": "Bureau of South and Central Asian Affairs",
-   "status": "Open",
-   "opening_date": "2026-12-03",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2028-02-01"
-   ],
-   "next_deadline": "2028-02-01",
-   "first_seen": "2026-12-04",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/362639",
    "source": "US",
    "identifier": "RFA-HG-28-003",
@@ -31321,6 +31237,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/361448",
+   "source": "US",
+   "identifier": "RFA-MH-28-100",
+   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": 4000000,
+   "currency": "USD",
+   "deadlines": [
+    "2029-06-26"
+   ],
+   "next_deadline": "2029-06-26",
+   "first_seen": "",
+   "changed_on": "2026-12-05",
+   "change": "Deadline: 2027-06-01 -> 2029-06-26; Status: Forthcoming -> Open"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360160",
    "source": "US",
    "identifier": "PAR-27-057",
@@ -31844,6 +31781,48 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361522",
+   "source": "US",
+   "identifier": "PAR-28-087",
+   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-11-07"
+   ],
+   "next_deadline": "2029-11-07",
+   "first_seen": "2026-12-05",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362108",
+   "source": "US",
+   "identifier": "PAR-28-010",
+   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-11-09"
+   ],
+   "next_deadline": "2029-11-09",
+   "first_seen": "",
+   "changed_on": "2026-12-05",
+   "change": "Deadline: 2027-02-23 -> 2029-11-09; Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/360946",
@@ -35493,7 +35472,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 1000000,
    "currency": "USD",
@@ -35512,7 +35491,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 5300000,
    "currency": "USD",
@@ -35531,7 +35510,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 43000000,
    "currency": "USD",
@@ -35569,7 +35548,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 5000000,
    "currency": "USD",
@@ -35588,7 +35567,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 12000000,
    "currency": "USD",
@@ -35607,7 +35586,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 2800000,
    "currency": "USD",
@@ -35626,7 +35605,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2027-01-15",
    "deadline_model": "estimated",
    "budget": 6300000,
    "currency": "USD",
@@ -35645,7 +35624,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": null,
    "currency": "USD",
@@ -35664,7 +35643,7 @@
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Substance Abuse and Mental Health Services Adminis",
    "status": "Forthcoming",
-   "opening_date": "2026-12-15",
+   "opening_date": "2026-12-31",
    "deadline_model": "estimated",
    "budget": 20000000,
    "currency": "USD",
