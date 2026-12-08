@@ -1,447 +1,6 @@
 {
- "generated_at": "2026-12-07T05:25:29Z",
+ "generated_at": "2026-12-08T05:23:26Z",
  "calls": [
-  {
-   "url": "https://www.grants.gov/search-results-detail/362982",
-   "source": "US",
-   "identifier": "2027FCAHDOM01",
-   "title": "NEA Arts and Artifacts Domestic Indemnity Program 1, FY2027 (12/26)",
-   "type": "Grant",
-   "programme": "National Endowment for the Arts (NEA)",
-   "call": "National Endowment for the Arts",
-   "status": "Open",
-   "opening_date": "2026-06-26",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364026",
-   "source": "US",
-   "identifier": "DE-FOA-0003577",
-   "title": "Silcon Carbide Cladding Lead Test Rod Development-Phase 1",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Energy (DOE)",
-   "call": "Idaho Field Office",
-   "status": "Open",
-   "opening_date": "2026-10-05",
-   "deadline_model": "",
-   "budget": 50000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364149",
-   "source": "US",
-   "identifier": "DFOP0019929",
-   "title": "FY26 DRL/IRF Global Request for Statements of Interest",
-   "type": "Other",
-   "programme": "Department of State (DOS)",
-   "call": "Bureau of Democracy Human Rights and Labor",
-   "status": "Open",
-   "opening_date": "2026-10-26",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364229",
-   "source": "US",
-   "identifier": "G27AS00047",
-   "title": "Cooperative Agreement for affiliated Partner with Chesapeake Watershed Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 180000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364230",
-   "source": "US",
-   "identifier": "G27AS00050",
-   "title": "Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 475000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364226",
-   "source": "US",
-   "identifier": "G27AS00053",
-   "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 341565,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364228",
-   "source": "US",
-   "identifier": "G27AS00054",
-   "title": "Cooperative Agreement for affiliated Partner with Great Basin Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 300000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364227",
-   "source": "US",
-   "identifier": "G27AS00055",
-   "title": "Cooperative Agreement for affiliated Partner with Great Lakes Northern Forest Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 377021,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364236",
-   "source": "US",
-   "identifier": "G27AS00056",
-   "title": "Cooperative Agreement for affiliated Partner with Hawai-Pacific Islands (HPI) Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 49844,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364235",
-   "source": "US",
-   "identifier": "G27AS00057",
-   "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 200000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364234",
-   "source": "US",
-   "identifier": "G27AS00058",
-   "title": "Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 300000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364233",
-   "source": "US",
-   "identifier": "G27AS00059",
-   "title": "Cooperative Agreement for affiliated Partner with Great Rivers Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 300000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364238",
-   "source": "US",
-   "identifier": "G27AS00060",
-   "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 150000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364237",
-   "source": "US",
-   "identifier": "G27AS00062",
-   "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 145220,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364239",
-   "source": "US",
-   "identifier": "G27AS00066",
-   "title": "Cooperative Agreement for affiliated Partner with Alaska Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 234460,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363963",
-   "source": "US",
-   "identifier": "HHS-2027-ACL-NIDILRR-ARCP-0300",
-   "title": "Advanced Rehabilitation Research Training (ARRT) Program - Community Living and Participation",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Administration for Community Living",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-05",
-   "deadline_model": "estimated",
-   "budget": 250000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363964",
-   "source": "US",
-   "identifier": "HHS-2027-ACL-NIDILRR-AREM-0301",
-   "title": "Advanced Rehabilitation Research Training (ARRT) Program - Employment",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Administration for Community Living",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-05",
-   "deadline_model": "estimated",
-   "budget": 250000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363965",
-   "source": "US",
-   "identifier": "HHS-2027-ACL-NIDILRR-ARHF-0302",
-   "title": "Advanced Rehabilitation Research Training (ARRT) Program - Health and Function",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Administration for Community Living",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-05",
-   "deadline_model": "estimated",
-   "budget": 250000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364222",
-   "source": "US",
-   "identifier": "O-OVW-2026-172811",
-   "title": "OVW Fiscal Year 2026 Grants to Tribal Domestic Violence and Sexual Assault Coalitions Program",
-   "type": "Grant",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Office on Violence Against Women",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": 6504802,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363804",
-   "source": "US",
-   "identifier": "RD-RBS-26-03-MPPEP",
-   "title": "MPPEP Phase 3 Invasive Wild-Caught Catfish",
-   "type": "Grant",
-   "programme": "Department of Agriculture (USDA)",
-   "call": "Rural Business-Cooperative Service ",
-   "status": "Open",
-   "opening_date": "2026-09-08",
-   "deadline_model": "",
-   "budget": 6000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362977",
-   "source": "US",
-   "identifier": "RFA-ES-28-001",
-   "title": "Limited Competition: Supporting Programs to Advance Research Knowledge in Environmental Health Sciences (SPARK-EHS) (UE5/T32 - Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-05",
-   "deadline_model": "estimated",
-   "budget": 40000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-07"
-   ],
-   "next_deadline": "2026-12-07",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-SG-JAPAN",
    "source": "EU",
@@ -586,6 +145,27 @@
    ],
    "next_deadline": "2026-12-08",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362802",
+   "source": "US",
+   "identifier": "USDA-NIFA-OP-011980",
+   "title": "Research Facilities Act Program",
+   "type": "Grant",
+   "programme": "Department of Agriculture (USDA)",
+   "call": "National Institute of Food and Agriculture",
+   "status": "Open",
+   "opening_date": "2026-06-15",
+   "deadline_model": "",
+   "budget": 121127200,
+   "currency": "USD",
+   "deadlines": [
+    "2026-12-08"
+   ],
+   "next_deadline": "2026-12-08",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -1686,6 +1266,27 @@
    ],
    "next_deadline": "2026-12-16",
    "first_seen": "2026-12-03",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364352",
+   "source": "US",
+   "identifier": "O-OJJDP-2026-172836",
+   "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Justice (USDOJ)",
+   "call": "Office of Juvenile Justice Delinquency Prevention ",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 31880315,
+   "currency": "USD",
+   "deadlines": [
+    "2026-12-16"
+   ],
+   "next_deadline": "2026-12-16",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -6087,27 +5688,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/359656",
-   "source": "US",
-   "identifier": "PAR-26-138",
-   "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2026-02-05",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-26"
-   ],
-   "next_deadline": "2027-01-26",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/360048",
    "source": "US",
    "identifier": "RFA-DA-28-011",
@@ -9184,6 +8764,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/362313",
+   "source": "US",
+   "identifier": "RFA-DA-28-015",
+   "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 4000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-09"
+   ],
+   "next_deadline": "2027-02-09",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-TVONLINE-1",
    "source": "EU",
    "identifier": "CREA-MEDIA-2027-TVONLINE-1",
@@ -9292,6 +8893,69 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/358821",
+   "source": "US",
+   "identifier": "RFA-AA-28-005",
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-10"
+   ],
+   "next_deadline": "2027-02-10",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/358826",
+   "source": "US",
+   "identifier": "RFA-AA-28-006",
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-10"
+   ],
+   "next_deadline": "2027-02-10",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/358827",
+   "source": "US",
+   "identifier": "RFA-AA-28-007",
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-10"
+   ],
+   "next_deadline": "2027-02-10",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360436",
    "source": "US",
    "identifier": "RFA-DK-27-119",
@@ -9351,6 +9015,27 @@
    ],
    "next_deadline": "2027-02-10",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/360622",
+   "source": "US",
+   "identifier": "RFA-DK-28-215",
+   "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 1600000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-10"
+   ],
+   "next_deadline": "2027-02-10",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -10763,6 +10448,111 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "title": "Fixed Premium Auction for RFNBO hydrogen production",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-H2",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 500000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "next_deadline": "2027-02-18",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-H2",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 500000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "next_deadline": "2027-02-18",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-HEAT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 1000000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "next_deadline": "2027-02-18",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-HEAT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 1000000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "next_deadline": "2027-02-18",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-HEAT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 1000000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "next_deadline": "2027-02-18",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364280",
    "source": "US",
    "identifier": "NNH25ZDA001N-USCAPS",
@@ -10822,6 +10612,27 @@
    ],
    "next_deadline": "2027-02-19",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361452",
+   "source": "US",
+   "identifier": "RFA-NS-28-015",
+   "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-19"
+   ],
+   "next_deadline": "2027-02-19",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -12467,6 +12278,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/360621",
+   "source": "US",
+   "identifier": "RFA-DK-28-212",
+   "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 6400000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-05"
+   ],
+   "next_deadline": "2027-03-05",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360625",
    "source": "US",
    "identifier": "RFA-DK-28-213",
@@ -13252,7 +13084,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
    "budget": 2000000,
@@ -13262,8 +13094,8 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "2026-12-02",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-02",
@@ -13273,7 +13105,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
    "budget": 29000000,
@@ -13283,8 +13115,8 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
@@ -13294,7 +13126,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
    "budget": 6000000,
@@ -13304,8 +13136,8 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
@@ -13315,7 +13147,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
    "budget": 2000000,
@@ -13325,8 +13157,8 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "2026-12-02",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05",
@@ -13336,7 +13168,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
    "budget": 3000000,
@@ -13346,8 +13178,8 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "2026-12-02",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364022",
@@ -13367,6 +13199,27 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364351",
+   "source": "US",
+   "identifier": "F27AS00018",
+   "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants",
+   "type": "Cooperative Agreement",
+   "programme": "Department of the Interior (DOI)",
+   "call": "Fish and Wildlife Service",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 400000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-13"
+   ],
+   "next_deadline": "2027-03-13",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -14145,6 +13998,28 @@
    ],
    "next_deadline": "2027-03-23",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-SME",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-SME",
+   "title": "Innovation Fund 2026 – SME",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-SME",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "multiple cut-off",
+   "budget": 200000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-23",
+    "2027-09-23"
+   ],
+   "next_deadline": "2027-03-23",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -16433,6 +16308,111 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-MAR",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-MAR",
+   "title": "Innovation Fund 2026 – Maritime",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-MAR",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 200000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-NZT-CTM-CRM",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-NZT-GENERAL-LSP",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS",
+   "source": "EU",
+   "identifier": "INNOVFUND-2026-NZT-PILOTS",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364332",
    "source": "US",
    "identifier": "NNH26ZTR001N-27NIAC-A3",
@@ -18564,27 +18544,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/362957",
-   "source": "US",
-   "identifier": "RFA-AI-28-006",
-   "title": "Clinical Data, Safety and Statistical Centers (CDSSC)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2027-02-01",
-   "deadline_model": "estimated",
-   "budget": 27094000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-06-01"
-   ],
-   "next_deadline": "2027-06-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/364338",
    "source": "US",
    "identifier": "RFA-CA-28-009",
@@ -18638,27 +18597,6 @@
    "opening_date": "2027-02-25",
    "deadline_model": "estimated",
    "budget": 2500000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-06-01"
-   ],
-   "next_deadline": "2027-06-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363052",
-   "source": "US",
-   "identifier": "RFA-DK-28-112",
-   "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2027-04-30",
-   "deadline_model": "estimated",
-   "budget": 28000000,
    "currency": "USD",
    "deadlines": [
     "2027-06-01"
@@ -18855,6 +18793,48 @@
    ],
    "next_deadline": "2027-06-07",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364349",
+   "source": "US",
+   "identifier": "RFA-HG-28-009",
+   "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Forthcoming",
+   "opening_date": "2027-05-03",
+   "deadline_model": "estimated",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-07"
+   ],
+   "next_deadline": "2027-06-07",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364350",
+   "source": "US",
+   "identifier": "RFA-HG-28-010",
+   "title": "Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Forthcoming",
+   "opening_date": "2027-05-03",
+   "deadline_model": "estimated",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-07"
+   ],
+   "next_deadline": "2027-06-07",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -19488,6 +19468,27 @@
    "first_seen": "2026-11-30",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362957",
+   "source": "US",
+   "identifier": "RFA-AI-28-006",
+   "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 35094000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-17"
+   ],
+   "next_deadline": "2027-06-17",
+   "first_seen": "",
+   "changed_on": "2026-12-08",
+   "change": "Deadline: 2027-06-01 -> 2027-06-17; Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/359274",
@@ -25021,6 +25022,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/361451",
+   "source": "US",
+   "identifier": "RFA-NS-28-018",
+   "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 4000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-10-21"
+   ],
+   "next_deadline": "2027-10-21",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/361431",
    "source": "US",
    "identifier": "RFA-RM-27-024",
@@ -29935,6 +29957,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/360385",
+   "source": "US",
+   "identifier": "RFA-NS-28-017",
+   "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 1750000,
+   "currency": "USD",
+   "deadlines": [
+    "2028-09-28"
+   ],
+   "next_deadline": "2028-09-28",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/359648",
    "source": "US",
    "identifier": "RFA-OD-25-010",
@@ -30099,6 +30142,27 @@
    ],
    "next_deadline": "2028-10-10",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361205",
+   "source": "US",
+   "identifier": "RFA-DA-28-014",
+   "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization – Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2028-10-13"
+   ],
+   "next_deadline": "2028-10-13",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -30519,6 +30583,27 @@
    ],
    "next_deadline": "2029-02-09",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362276",
+   "source": "US",
+   "identifier": "PAR-28-069",
+   "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-02-15"
+   ],
+   "next_deadline": "2029-02-15",
+   "first_seen": "2026-12-08",
    "changed_on": "",
    "change": ""
   },
@@ -31036,27 +31121,6 @@
    "call": "National Institutes of Health",
    "status": "Open",
    "opening_date": "2026-05-05",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2029-05-25"
-   ],
-   "next_deadline": "2029-05-25",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/359732",
-   "source": "US",
-   "identifier": "PAR-27-082",
-   "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2026-05-07",
    "deadline_model": "",
    "budget": null,
    "currency": "USD",
@@ -31699,6 +31763,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/359073",
+   "source": "US",
+   "identifier": "PAR-28-102",
+   "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-10-15"
+   ],
+   "next_deadline": "2029-10-15",
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360675",
    "source": "US",
    "identifier": "PAR-27-090",
@@ -31991,6 +32076,27 @@
    "first_seen": "",
    "changed_on": "2026-12-04",
    "change": "Deadline: 2027-02-16 -> 2030-03-16; Status: Forthcoming -> Open"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363052",
+   "source": "US",
+   "identifier": "RFA-DK-28-112",
+   "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-07",
+   "deadline_model": "",
+   "budget": 28000000,
+   "currency": "USD",
+   "deadlines": [
+    "2030-05-30"
+   ],
+   "next_deadline": "2030-05-30",
+   "first_seen": "",
+   "changed_on": "2026-12-08",
+   "change": "Deadline: 2027-06-01 -> 2030-05-30; Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/359236",
@@ -33064,27 +33170,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363684",
-   "source": "US",
-   "identifier": "26-516",
-   "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2026-08-21",
-   "deadline_model": "",
-   "budget": 110000000,
-   "currency": "USD",
-   "deadlines": [
-    "2076-10-27"
-   ],
-   "next_deadline": "2076-10-27",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/347680",
    "source": "US",
    "identifier": "23-578",
@@ -33143,27 +33228,6 @@
     "2076-11-04"
    ],
    "next_deadline": "2076-11-04",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/324369",
-   "source": "US",
-   "identifier": "PD-20-144Y",
-   "title": "Foundational Research in Robotics (FRR)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2020-02-12",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2076-11-10"
-   ],
-   "next_deadline": "2076-11-10",
    "first_seen": "",
    "changed_on": "",
    "change": ""
@@ -33230,6 +33294,27 @@
    "first_seen": "",
    "changed_on": "2026-12-02",
    "change": "Deadline: 2076-11-19 -> 2076-12-01"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363684",
+   "source": "US",
+   "identifier": "26-516",
+   "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+   "type": "Grant",
+   "programme": "U.S. National Science Foundation (NSF)",
+   "call": "U.S. National Science Foundation",
+   "status": "Open",
+   "opening_date": "2026-08-21",
+   "deadline_model": "",
+   "budget": 110000000,
+   "currency": "USD",
+   "deadlines": [
+    "2076-12-07"
+   ],
+   "next_deadline": "2076-12-07",
+   "first_seen": "",
+   "changed_on": "2026-12-08",
+   "change": "Deadline: 2076-10-27 -> 2076-12-07"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/358289",
@@ -35211,6 +35296,25 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/324369",
+   "source": "US",
+   "identifier": "PD-20-144Y",
+   "title": "Foundational Research in Robotics (FRR)",
+   "type": "Grant",
+   "programme": "U.S. National Science Foundation (NSF)",
+   "call": "U.S. National Science Foundation",
+   "status": "Open",
+   "opening_date": "2020-02-12",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [],
+   "next_deadline": "",
+   "first_seen": "",
+   "changed_on": "2026-12-08",
+   "change": "Deadline: 2076-11-10 -> none"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/350469",
