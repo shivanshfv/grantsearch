@@ -1,174 +1,6 @@
 {
- "generated_at": "2026-12-08T05:23:26Z",
+ "generated_at": "2026-12-09T05:27:09Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-   "source": "EU",
-   "identifier": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-   "title": "International collaboration EU and Japan on semiconductors",
-   "type": "Grant topic",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-   "status": "Open",
-   "opening_date": "2026-07-07",
-   "deadline_model": "single-stage",
-   "budget": 5000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
-   "source": "EU",
-   "identifier": "EuropeAid/187862/DD/ACT/Multi",
-   "title": "Estamos Juntos: joining forces for civic engagement Strengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
-   "type": "External action call",
-   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
-   "call": "187862",
-   "status": "Open",
-   "opening_date": "2026-10-22",
-   "deadline_model": "",
-   "budget": 1000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364163",
-   "source": "US",
-   "identifier": "O-BJA-2026-172771",
-   "title": "BJA FY 2026 Postconviction Testing of DNA Evidence",
-   "type": "Grant",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Bureau of Justice Assistance",
-   "status": "Open",
-   "opening_date": "2026-10-28",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364297",
-   "source": "US",
-   "identifier": "O-BJA-2026-172819",
-   "title": "OJP FY 2026 Special Attorneys Program Round 12",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Bureau of Justice Assistance",
-   "status": "Open",
-   "opening_date": "2026-11-20",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/360753",
-   "source": "US",
-   "identifier": "RFA-OH-26-015",
-   "title": "Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Open",
-   "opening_date": "2026-05-08",
-   "deadline_model": "",
-   "budget": 18000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363054",
-   "source": "US",
-   "identifier": "RFA-OH-27-031",
-   "title": "World Trade Center Health Program Mentored Research Scientist Career Development Award (K01)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Centers for Disease Control and Prevention - ERA",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-07",
-   "deadline_model": "estimated",
-   "budget": 11340000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361418",
-   "source": "US",
-   "identifier": "USDA-FS-2026-GLRI-CFP",
-   "title": "Great Lakes Restoration Initiative: Community Forest and Open Space Conservation Program",
-   "type": "Grant",
-   "programme": "Department of Agriculture (USDA)",
-   "call": "Forest Service",
-   "status": "Open",
-   "opening_date": "2026-07-22",
-   "deadline_model": "",
-   "budget": 3500000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362802",
-   "source": "US",
-   "identifier": "USDA-NIFA-OP-011980",
-   "title": "Research Facilities Act Program",
-   "type": "Grant",
-   "programme": "Department of Agriculture (USDA)",
-   "call": "National Institute of Food and Agriculture",
-   "status": "Open",
-   "opening_date": "2026-06-15",
-   "deadline_model": "",
-   "budget": 121127200,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "next_deadline": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://www.grants.gov/search-results-detail/363880",
    "source": "US",
@@ -210,27 +42,6 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
-   "source": "EU",
-   "identifier": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "type": "Grant topic",
-   "programme": "EU Bodies and Agencies (EUBA)",
-   "call": "EUBA-EFSA-2026-PLANTS-02",
-   "status": "Open",
-   "opening_date": "2026-10-06",
-   "deadline_model": "single-stage",
-   "budget": 500000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-09"
-   ],
-   "next_deadline": "2026-12-09",
-   "first_seen": "2026-12-03",
-   "changed_on": "2026-12-04",
-   "change": "Deadline: 2026-12-08 -> 2026-12-09"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364342",
@@ -1480,6 +1291,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
+   "source": "EU",
+   "identifier": "EUBA-EFSA-2026-PLANTS-02",
+   "title": "Database on alternatives to pesticides (emergency authorisations)",
+   "type": "Grant topic",
+   "programme": "EU Bodies and Agencies (EUBA)",
+   "call": "EUBA-EFSA-2026-PLANTS-02",
+   "status": "Open",
+   "opening_date": "2026-10-06",
+   "deadline_model": "single-stage",
+   "budget": 500000,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-12-22"
+   ],
+   "next_deadline": "2026-12-22",
+   "first_seen": "2026-12-03",
+   "changed_on": "2026-12-09",
+   "change": "Deadline: 2026-12-09 -> 2026-12-22"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/359782",
    "source": "US",
    "identifier": "HR001125S0011",
@@ -1518,6 +1350,27 @@
    ],
    "next_deadline": "2026-12-22",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364097",
+   "source": "US",
+   "identifier": "O-BJA-2026-172793",
+   "title": "OJP FY 2026 Integrity in American Elections Grant Program",
+   "type": "Grant",
+   "programme": "Department of Justice (USDOJ)",
+   "call": "Bureau of Justice Assistance",
+   "status": "Open",
+   "opening_date": "2026-10-15",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2026-12-22"
+   ],
+   "next_deadline": "2026-12-22",
+   "first_seen": "2026-12-09",
    "changed_on": "",
    "change": ""
   },
@@ -2500,6 +2353,27 @@
    ],
    "next_deadline": "2027-01-05",
    "first_seen": "2026-12-03",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362846",
+   "source": "US",
+   "identifier": "O-BJA-2026-172640",
+   "title": "BJA FY 2026 Invited to Apply -Byrne Discretionary Community Project Grants/Byrne Discretionary Grants Program",
+   "type": "Grant",
+   "programme": "Department of Justice (USDOJ)",
+   "call": "Bureau of Justice Assistance",
+   "status": "Open",
+   "opening_date": "2026-06-17",
+   "deadline_model": "",
+   "budget": 410642547,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-05"
+   ],
+   "next_deadline": "2027-01-05",
+   "first_seen": "2026-12-09",
    "changed_on": "",
    "change": ""
   },
@@ -9103,27 +8977,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363450",
-   "source": "US",
-   "identifier": "HRSA-27-014",
-   "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-10",
-   "deadline_model": "estimated",
-   "budget": 76000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-02-11"
-   ],
-   "next_deadline": "2027-02-11",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363392",
    "source": "US",
    "identifier": "HRSA-27-019",
@@ -10686,7 +10539,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-EDU-2027-PEX-TEACH-ACA",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-09",
    "deadline_model": "single-stage",
    "budget": 37500000,
@@ -10696,8 +10549,8 @@
    ],
    "next_deadline": "2027-02-23",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/363523",
@@ -12530,6 +12383,27 @@
    "change": "Deadline: 2026-12-15 -> 2027-03-08"
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/361831",
+   "source": "US",
+   "identifier": "RFA-AI-28-030",
+   "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-08",
+   "deadline_model": "",
+   "budget": 1280000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "2026-12-09",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363189",
    "source": "US",
    "identifier": "RFA-OH-27-034",
@@ -13813,6 +13687,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363450",
+   "source": "US",
+   "identifier": "HRSA-27-014",
+   "title": "Fiscal Year (FY) 2027 State and Regional Primary Care Association (PCA) Cooperative Agreements",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-18",
+   "deadline_model": "estimated",
+   "budget": 76000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-18"
+   ],
+   "next_deadline": "2027-03-18",
+   "first_seen": "",
+   "changed_on": "2026-12-09",
+   "change": "Deadline: 2027-02-11 -> 2027-03-18"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363516",
    "source": "US",
    "identifier": "HRSA-27-022",
@@ -15061,7 +14956,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-MSCA-2027-COFUND-01",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadline_model": "single-stage",
    "budget": 51320085,
@@ -15071,8 +14966,8 @@
    ],
    "next_deadline": "2027-04-06",
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-02-01",
@@ -16210,7 +16105,7 @@
    "type": "Grant topic",
    "programme": "Justice Programme (JUST)",
    "call": "JUST-2027-JCOO",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-09",
    "deadline_model": "single-stage",
    "budget": 5750000,
@@ -16220,8 +16115,8 @@
    ],
    "next_deadline": "2027-04-21",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CRIMINAL",
@@ -16231,7 +16126,7 @@
    "type": "Grant topic",
    "programme": "Justice Programme (JUST)",
    "call": "JUST-2027-JCOO",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-09",
    "deadline_model": "single-stage",
    "budget": 5750000,
@@ -16241,8 +16136,8 @@
    ],
    "next_deadline": "2027-04-21",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-INNOVLAB",
@@ -35296,25 +35191,6 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/324369",
-   "source": "US",
-   "identifier": "PD-20-144Y",
-   "title": "Foundational Research in Robotics (FRR)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2020-02-12",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [],
-   "next_deadline": "",
-   "first_seen": "",
-   "changed_on": "2026-12-08",
-   "change": "Deadline: 2076-11-10 -> none"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/350469",
