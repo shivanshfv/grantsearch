@@ -1,30 +1,6 @@
 {
- "generated_at": "2026-12-12T20:49:13Z",
+ "generated_at": "2026-12-13T19:59:17Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721",
-   "source": "EU",
-   "identifier": "CERV-2024-CITIZENS-VALUES",
-   "title": "Low threshold - Elérhető",
-   "type": "Cascade funding call",
-   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-19",
-   "deadline_model": "multiple cut-off",
-   "budget": 265000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-12",
-    "2027-02-12",
-    "2027-04-12",
-    "2027-06-12"
-   ],
-   "next_deadline": "2026-12-12",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601",
    "source": "EU",
@@ -8760,6 +8736,30 @@
    "currency": "USD",
    "deadlines": [
     "2027-02-12"
+   ],
+   "next_deadline": "2027-02-12",
+   "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721",
+   "source": "EU",
+   "identifier": "CERV-2024-CITIZENS-VALUES",
+   "title": "Low threshold - Elérhető",
+   "type": "Cascade funding call",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-10-19",
+   "deadline_model": "multiple cut-off",
+   "budget": 265000,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-12-12",
+    "2027-02-12",
+    "2027-04-12",
+    "2027-06-12"
    ],
    "next_deadline": "2027-02-12",
    "first_seen": "",
