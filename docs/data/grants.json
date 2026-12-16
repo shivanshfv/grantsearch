@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:17:31Z",
+ "generated_at": "2026-12-16T16:01:46Z",
  "calls": [
   {
    "url": "https://www.grants.gov/search-results-detail/364098",
@@ -125,27 +125,6 @@
    ],
    "next_deadline": "2026-12-16",
    "first_seen": "2026-12-08",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361526",
-   "source": "US",
-   "identifier": "DE-FOA-0003612",
-   "title": "The Genesis Mission: Transforming Science and Energy with AI",
-   "type": "Other",
-   "programme": "Department of Energy - Office of Science (PAMS)",
-   "call": "Office of Science",
-   "status": "Open",
-   "opening_date": "2026-03-17",
-   "deadline_model": "",
-   "budget": 293760000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-17"
-   ],
-   "next_deadline": "2026-12-17",
-   "first_seen": "",
    "changed_on": "",
    "change": ""
   },
@@ -1277,6 +1256,74 @@
    "first_seen": "",
    "changed_on": "2026-11-25",
    "change": "Deadline: 2026-12-08 -> 2027-01-05"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA",
+   "source": "EU",
+   "identifier": "UCPM-2027-RESPONSE-IBA",
+   "title": "UCPM response emergency actions",
+   "type": "Grant topic",
+   "programme": "Union Civil Protection Mechanism (UCPM)",
+   "call": "UCPM-2027-RESPONSE-IBA",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "multiple cut-off",
+   "budget": 29680000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23",
+    "2027-03-31",
+    "2027-04-06",
+    "2027-04-13",
+    "2027-04-20",
+    "2027-04-27",
+    "2027-05-04",
+    "2027-05-11",
+    "2027-05-18",
+    "2027-05-25",
+    "2027-06-01",
+    "2027-06-08",
+    "2027-06-15",
+    "2027-06-22",
+    "2027-06-29",
+    "2027-07-06",
+    "2027-07-13",
+    "2027-07-27",
+    "2027-08-03",
+    "2027-08-10",
+    "2027-08-17",
+    "2027-08-24",
+    "2027-08-31",
+    "2027-09-14",
+    "2027-09-21",
+    "2027-09-28",
+    "2027-10-05",
+    "2027-10-12",
+    "2027-10-19",
+    "2027-10-26",
+    "2027-11-03",
+    "2027-11-09",
+    "2027-11-16",
+    "2027-11-23",
+    "2027-12-01",
+    "2027-12-07",
+    "2027-12-14"
+   ],
+   "next_deadline": "2027-01-05",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16761",
@@ -7602,7 +7649,7 @@
    "change": "Status: Forthcoming -> Open"
   },
   {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=188166",
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188166",
    "source": "EU",
    "identifier": "EuropeAid/188166/DD/ACT/UG",
    "title": "Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda",
@@ -7618,7 +7665,7 @@
     "2027-02-09"
    ],
    "next_deadline": "2027-02-09",
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-12-16",
    "changed_on": "",
    "change": ""
   },
@@ -7811,6 +7858,27 @@
    ],
    "next_deadline": "2027-02-10",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188176",
+   "source": "EU",
+   "identifier": "EuropeAid/188176/DD/ACT/MR",
+   "title": "Prévention des conflits et promotion du dialogue interculturel en Mauritanie - Appuyer la participation de la jeunesse à une société inclusive et durable",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "188176",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "",
+   "budget": 2600000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-10"
+   ],
+   "next_deadline": "2027-02-10",
+   "first_seen": "2026-12-16",
    "changed_on": "",
    "change": ""
   },
@@ -12275,6 +12343,69 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB",
+   "source": "EU",
+   "identifier": "ERASMUS-EDU-2027-POL-EXP-CB",
+   "title": "Capacity building for advisory and support services on evidence-based school improvement",
+   "type": "Grant topic",
+   "programme": "Erasmus (ERASMUS )",
+   "call": "ERASMUS-EDU-2027-POL-EXP-CB",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "single-stage",
+   "budget": 30000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-11"
+   ],
+   "next_deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "source": "EU",
+   "identifier": "ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "title": "Developing a European quality assurance framework for educational technology (EdTech)",
+   "type": "Grant topic",
+   "programme": "Erasmus (ERASMUS )",
+   "call": "ERASMUS-EDU-2027-POL-EXP",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-11"
+   ],
+   "next_deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "source": "EU",
+   "identifier": "ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "title": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+   "type": "Grant topic",
+   "programme": "Erasmus (ERASMUS )",
+   "call": "ERASMUS-EDU-2027-POL-EXP",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-11"
+   ],
+   "next_deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01",
    "source": "EU",
    "identifier": "HORIZON-WIDERA-2027-05-ERA-01",
@@ -12315,6 +12446,27 @@
    "first_seen": "2026-12-01",
    "changed_on": "2026-12-08",
    "change": "Status: Forthcoming -> Open"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
+   "source": "EU",
+   "identifier": "HORIZON-WIDERA-2027-05-ERA-03",
+   "title": "Pillar III: Science comes to town 2029",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-WIDERA-2027-05",
+   "status": "Open",
+   "opening_date": "2026-12-08",
+   "deadline_model": "single-stage",
+   "budget": 6000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-11"
+   ],
+   "next_deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
@@ -23214,6 +23366,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/361526",
+   "source": "US",
+   "identifier": "DE-FOA-0003612",
+   "title": "The Genesis Mission: Transforming Science and Energy with AI",
+   "type": "Other",
+   "programme": "Department of Energy - Office of Science (PAMS)",
+   "call": "Office of Science",
+   "status": "Open",
+   "opening_date": "2026-03-17",
+   "deadline_model": "",
+   "budget": 293760000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-09-30"
+   ],
+   "next_deadline": "2027-09-30",
+   "first_seen": "",
+   "changed_on": "2026-12-16",
+   "change": "Deadline: 2026-12-17 -> 2027-09-30"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/363993",
