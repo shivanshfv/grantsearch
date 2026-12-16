@@ -1,493 +1,6 @@
 {
- "generated_at": "2026-12-14T22:48:35Z",
+ "generated_at": "2026-12-16T01:17:31Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601",
-   "source": "EU",
-   "identifier": "CREA-CULT-2025-COOP-UA-1",
-   "title": "ZMINA:Resilience. Rolling call for International Showcasing of co-creation projects",
-   "type": "Cascade funding call",
-   "programme": "Creative Europe Programme (CREA)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-06-15",
-   "deadline_model": "multiple cut-off",
-   "budget": 950000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-09-14",
-    "2026-12-14",
-    "2027-03-15",
-    "2027-06-14",
-    "2027-10-15"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16121",
-   "source": "EU",
-   "identifier": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU",
-   "title": "European Joint Master’s Programme in Digital Society, Social Innovation and Global Citizenship (DIGISOC) DIGISOC Scholarship Programme Academic Year 2026/2027 UPOL Call for Application",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-12",
-   "deadline_model": "single-stage",
-   "budget": 11000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/351404",
-   "source": "US",
-   "identifier": "HM047623BAA0001",
-   "title": "Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Defense (DOD)",
-   "call": "National Geospatial-Intelligence Agency ",
-   "status": "Open",
-   "opening_date": "2023-12-15",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16601",
-   "source": "EU",
-   "identifier": "HORIZON-EIT-2025-KIC-IBA-EntrEduSkills",
-   "title": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-14",
-   "deadline_model": "single-stage",
-   "budget": 2000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16482",
-   "source": "EU",
-   "identifier": "HORIZON-WIDERA-2025-06-ERA-01",
-   "title": "VALLEYS Open Call #1",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-14",
-   "deadline_model": "single-stage",
-   "budget": 210000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364253",
-   "source": "US",
-   "identifier": "NEAPS2604",
-   "title": "US-Greece & US-UK Artist Exchange, FY 2027",
-   "type": "Cooperative Agreement",
-   "programme": "National Endowment for the Arts (NEA)",
-   "call": "National Endowment for the Arts",
-   "status": "Open",
-   "opening_date": "2026-11-12",
-   "deadline_model": "",
-   "budget": 1000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364370",
-   "source": "US",
-   "identifier": "O-SMART-2026-172840",
-   "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
-   "type": "Grant",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "SMART",
-   "status": "Open",
-   "opening_date": "2026-12-10",
-   "deadline_model": "",
-   "budget": 2187462,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "2026-12-11",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364368",
-   "source": "US",
-   "identifier": "O-SMART-2026-172841",
-   "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "SMART",
-   "status": "Open",
-   "opening_date": "2026-12-10",
-   "deadline_model": "",
-   "budget": 965000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "2026-12-11",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364267",
-   "source": "US",
-   "identifier": "RFA-FD-27-001",
-   "title": "Research on Complex Generics",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Food and Drug Administration",
-   "status": "Open",
-   "opening_date": "2026-11-13",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/358854",
-   "source": "US",
-   "identifier": "RFA-HG-27-007",
-   "title": "Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2026-10-09",
-   "deadline_model": "",
-   "budget": 15000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/358855",
-   "source": "US",
-   "identifier": "RFA-HG-27-008",
-   "title": "IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2026-10-09",
-   "deadline_model": "",
-   "budget": 6000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/359277",
-   "source": "US",
-   "identifier": "RFA-HG-27-009",
-   "title": "Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2026-10-09",
-   "deadline_model": "",
-   "budget": 10000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/359170",
-   "source": "US",
-   "identifier": "RFA-HG-27-010",
-   "title": "Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Open",
-   "opening_date": "2026-10-09",
-   "deadline_model": "",
-   "budget": 5000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-14"
-   ],
-   "next_deadline": "2026-12-14",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361896",
-   "source": "US",
-   "identifier": "20-597",
-   "title": "Arctic Doctoral Dissertation Research Improvement Grants (Arctic DDRIG) Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2026-04-14",
-   "deadline_model": "",
-   "budget": 1250000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361480",
-   "source": "US",
-   "identifier": "20260511-PCS",
-   "title": "Collections Stewardship",
-   "type": "Grant",
-   "programme": "National Endowment for the Humanities (NEH)",
-   "call": "National Endowment for the Humanities",
-   "status": "Open",
-   "opening_date": "2026-03-11",
-   "deadline_model": "",
-   "budget": 14000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16381",
-   "source": "EU",
-   "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-   "title": "VIC FSTP – UNINT Advanced Training Programme Scholarships 2026-2027",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-06",
-   "deadline_model": "single-stage",
-   "budget": 3200,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2026-FNLC-CSA-PREP",
-   "source": "EU",
-   "identifier": "EDF-EDIP-P-2026-FNLC-CSA-PREP",
-   "title": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
-   "type": "Grant topic",
-   "programme": "European Defence Fund (EDF)",
-   "call": "EDF-EDIP-P-2026-FNLC-CSA",
-   "status": "Open",
-   "opening_date": "2026-10-15",
-   "deadline_model": "single-stage",
-   "budget": null,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "2026-11-29",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13903",
-   "source": "EU",
-   "identifier": "HORIZON-CL6-2024-CLIMATE-01-5",
-   "title": "WoodStock Grants to support climate-smart wood construction solutions",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-09-15",
-   "deadline_model": "single-stage",
-   "budget": 200000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ISF-2026-TF2-AG-CYBER-DIGITAL",
-   "source": "EU",
-   "identifier": "ISF-2026-TF2-AG-CYBER-DIGITAL",
-   "title": "Digital Investigations",
-   "type": "Grant topic",
-   "programme": "Internal Security Fund (ISF)",
-   "call": "ISF-2026-TF2-AG-CYBER",
-   "status": "Open",
-   "opening_date": "2026-09-15",
-   "deadline_model": "single-stage",
-   "budget": 6200000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "2026-11-30",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ISF-2026-TF2-AG-CYBER-STANDARD",
-   "source": "EU",
-   "identifier": "ISF-2026-TF2-AG-CYBER-STANDARD",
-   "title": "Standardisation",
-   "type": "Grant topic",
-   "programme": "Internal Security Fund (ISF)",
-   "call": "ISF-2026-TF2-AG-CYBER",
-   "status": "Open",
-   "opening_date": "2026-09-15",
-   "deadline_model": "single-stage",
-   "budget": 6200000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364224",
-   "source": "US",
-   "identifier": "O-BJA-2026-172810",
-   "title": "BJA FY26 State Criminal Alien Assistance Program (SCAAP)",
-   "type": "Other",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Bureau of Justice Assistance",
-   "status": "Open",
-   "opening_date": "2026-11-05",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364348",
-   "source": "US",
-   "identifier": "O-OJJDP-2026-172835",
-   "title": "OJJDP FY 2026 Invited to Apply - Regional Children’s Advocacy Centers Program",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Office of Juvenile Justice Delinquency Prevention ",
-   "status": "Open",
-   "opening_date": "2026-12-04",
-   "deadline_model": "",
-   "budget": 3600000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "2026-12-05",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/302271",
-   "source": "US",
-   "identifier": "PD-18-1269",
-   "title": "Statistics",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2018-03-29",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-15"
-   ],
-   "next_deadline": "2026-12-15",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://www.grants.gov/search-results-detail/364098",
    "source": "US",
@@ -612,27 +125,6 @@
    ],
    "next_deadline": "2026-12-16",
    "first_seen": "2026-12-08",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362718",
-   "source": "US",
-   "identifier": "PIH-2600-DC-0048",
-   "title": "Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026",
-   "type": "Grant",
-   "programme": "Department of Housing and Urban Development (HUD)",
-   "call": "Department of Housing and Urban Development",
-   "status": "Forthcoming",
-   "opening_date": "2026-09-16",
-   "deadline_model": "estimated",
-   "budget": 125000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-16"
-   ],
-   "next_deadline": "2026-12-16",
-   "first_seen": "",
    "changed_on": "",
    "change": ""
   },
@@ -3788,6 +3280,48 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364408",
+   "source": "US",
+   "identifier": "DE-FOA-0003669",
+   "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Energy (DOE)",
+   "call": "Advanced Research Projects Agency Energy ",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": 30000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-19"
+   ],
+   "next_deadline": "2027-01-19",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364409",
+   "source": "US",
+   "identifier": "DE-FOA-0003670",
+   "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Energy (DOE)",
+   "call": "Advanced Research Projects Agency Energy ",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": 30000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-19"
+   ],
+   "next_deadline": "2027-01-19",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-LSSNCESE",
    "source": "EU",
    "identifier": "ERASMUS-SPORT-2027-LSSNCESE",
@@ -4556,27 +4090,6 @@
    "status": "Open",
    "opening_date": "2024-09-03",
    "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-25"
-   ],
-   "next_deadline": "2027-01-25",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362722",
-   "source": "US",
-   "identifier": "PAR-27-105",
-   "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-09-26",
-   "deadline_model": "estimated",
    "budget": null,
    "currency": "USD",
    "deadlines": [
@@ -6340,6 +5853,27 @@
    "first_seen": "2026-12-03",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2026-FNLC-CSA-PREP",
+   "source": "EU",
+   "identifier": "EDF-EDIP-P-2026-FNLC-CSA-PREP",
+   "title": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
+   "type": "Grant topic",
+   "programme": "European Defence Fund (EDF)",
+   "call": "EDF-EDIP-P-2026-FNLC-CSA",
+   "status": "Open",
+   "opening_date": "2026-10-15",
+   "deadline_model": "single-stage",
+   "budget": null,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-02"
+   ],
+   "next_deadline": "2027-02-02",
+   "first_seen": "2026-11-29",
+   "changed_on": "2026-12-16",
+   "change": "Deadline: 2026-12-15 -> 2027-02-02"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-01-MAT-PROD-02",
@@ -12089,6 +11623,27 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187889PROSPECTSEN",
+   "source": "EU",
+   "identifier": "EuropeAid/187889/DD/ACT/LB",
+   "title": "Strengthening Maritime Governance and Implementation of Mandatory IMO Instruments in Lebanon",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "187889",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": 1500000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-08"
+   ],
+   "next_deadline": "2027-03-08",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363791",
    "source": "US",
    "identifier": "HHS-2027-ACF-OHS-CH-0112",
@@ -12762,27 +12317,6 @@
    "change": "Status: Forthcoming -> Open"
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03",
-   "source": "EU",
-   "identifier": "HORIZON-WIDERA-2027-05-ERA-03",
-   "title": "Pillar III: Science comes to town 2029",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-WIDERA-2027-05",
-   "status": "Open",
-   "opening_date": "2026-12-08",
-   "deadline_model": "single-stage",
-   "budget": 6000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-03-11"
-   ],
-   "next_deadline": "2027-03-11",
-   "first_seen": "2026-12-01",
-   "changed_on": "2026-12-08",
-   "change": "Status: Forthcoming -> Open"
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
    "source": "EU",
    "identifier": "HORIZON-WIDERA-2027-05-ERA-04",
@@ -12902,6 +12436,31 @@
    "currency": "USD",
    "deadlines": [
     "2027-03-15"
+   ],
+   "next_deadline": "2027-03-15",
+   "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601",
+   "source": "EU",
+   "identifier": "CREA-CULT-2025-COOP-UA-1",
+   "title": "ZMINA:Resilience. Rolling call for International Showcasing of co-creation projects",
+   "type": "Cascade funding call",
+   "programme": "Creative Europe Programme (CREA)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-06-15",
+   "deadline_model": "multiple cut-off",
+   "budget": 950000,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-09-14",
+    "2026-12-14",
+    "2027-03-15",
+    "2027-06-14",
+    "2027-10-15"
    ],
    "next_deadline": "2027-03-15",
    "first_seen": "",
@@ -13670,7 +13229,7 @@
    "url": "https://www.grants.gov/search-results-detail/363417",
    "source": "US",
    "identifier": "RFA-OH-27-054",
-   "title": "World Trade Center Youth Research Coordinating Center (U54)",
+   "title": "9/11 Center for Research in Survivors with Early Life Exposure (RISE) (U54)",
    "type": "Cooperative Agreement",
    "programme": "Department of Health and Human Services (HHS)",
    "call": "Centers for Disease Control and Prevention - ERA",
@@ -13936,6 +13495,27 @@
    ],
    "next_deadline": "2027-03-31",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364410",
+   "source": "US",
+   "identifier": "DE-FOA-0003656",
+   "title": "Nuclear Reactor Safety Training and Workforce Development Program",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Energy (DOE)",
+   "call": "Idaho Field Office",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": 44907918,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-31"
+   ],
+   "next_deadline": "2027-03-31",
+   "first_seen": "2026-12-16",
    "changed_on": "",
    "change": ""
   },
@@ -14213,6 +13793,27 @@
    "change": "Deadline: 2026-12-31 -> 2027-03-31"
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364411",
+   "source": "US",
+   "identifier": "FOA-ETA-27-10",
+   "title": "Pay-for-Performance Incentive Payments Program Round 2",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Labor (DOL)",
+   "call": "Employment and Training Administration",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-01",
+   "deadline_model": "estimated",
+   "budget": 127000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-04-01"
+   ],
+   "next_deadline": "2027-04-01",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363970",
    "source": "US",
    "identifier": "HHS-2027-ACL-NIDILRR-DPTB-0311",
@@ -14465,6 +14066,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/362718",
+   "source": "US",
+   "identifier": "PIH-2600-DC-0048",
+   "title": "Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026",
+   "type": "Grant",
+   "programme": "Department of Housing and Urban Development (HUD)",
+   "call": "Department of Housing and Urban Development",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-07",
+   "deadline_model": "estimated",
+   "budget": 125000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-04-01"
+   ],
+   "next_deadline": "2027-04-01",
+   "first_seen": "",
+   "changed_on": "2026-12-16",
+   "change": "Deadline: 2026-12-16 -> 2027-04-01"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363416",
    "source": "US",
    "identifier": "CDC-RFA-TO-23-00010101SUPP27",
@@ -14503,6 +14125,27 @@
    ],
    "next_deadline": "2027-04-02",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364407",
+   "source": "US",
+   "identifier": "FA955027S003",
+   "title": "INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)",
+   "type": "Grant",
+   "programme": "Department of Defense (DOD)",
+   "call": "Air Force Office of Scientific Research",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-04-02"
+   ],
+   "next_deadline": "2027-04-02",
+   "first_seen": "2026-12-16",
    "changed_on": "",
    "change": ""
   },
@@ -15345,7 +14988,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-MSCA-2027-SE-01",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 95147149,
@@ -15355,8 +14998,8 @@
    ],
    "next_deadline": "2027-04-13",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/358036",
@@ -15387,7 +15030,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 24000000,
@@ -15397,8 +15040,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04",
@@ -15408,7 +15051,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 13500000,
@@ -15418,8 +15061,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05",
@@ -15429,7 +15072,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 16000000,
@@ -15439,8 +15082,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
@@ -15450,7 +15093,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 8000000,
@@ -15460,8 +15103,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
@@ -15471,7 +15114,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 5000000,
@@ -15481,8 +15124,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-14",
@@ -15492,7 +15135,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 6500000,
@@ -15502,8 +15145,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-15",
@@ -15513,7 +15156,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 2000000,
@@ -15523,8 +15166,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
@@ -15534,7 +15177,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 15000000,
@@ -15544,8 +15187,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17",
@@ -15555,7 +15198,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 14000000,
@@ -15565,8 +15208,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18",
@@ -15576,7 +15219,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 20000000,
@@ -15586,8 +15229,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-20",
@@ -15597,7 +15240,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-03",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "single-stage",
    "budget": 7000000,
@@ -15607,8 +15250,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07",
@@ -15618,7 +15261,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-04-Two-Stage",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "two-stage",
    "budget": 48000000,
@@ -15629,8 +15272,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "2026-11-28",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D5-09",
@@ -15640,7 +15283,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-CL5-2027-04-Two-Stage",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-15",
    "deadline_model": "two-stage",
    "budget": 5000000,
@@ -15651,8 +15294,8 @@
    ],
    "next_deadline": "2027-04-14",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/363973",
@@ -18460,6 +18103,27 @@
    "change": "Status: Forthcoming -> Open"
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/360645",
+   "source": "US",
+   "identifier": "RFA-AT-28-001",
+   "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": 2500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-06-01"
+   ],
+   "next_deadline": "2027-06-01",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364338",
    "source": "US",
    "identifier": "RFA-CA-28-009",
@@ -20110,7 +19774,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-EDU-2026-NARIC-EHEA",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-16",
    "deadline_model": "single-stage",
    "budget": 6000000,
@@ -20120,8 +19784,8 @@
    ],
    "next_deadline": "2027-07-15",
    "first_seen": "2026-12-11",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
@@ -20131,7 +19795,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-EDU-2026-NARIC-EHEA",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-16",
    "deadline_model": "single-stage",
    "budget": 3000000,
@@ -20141,8 +19805,8 @@
    ],
    "next_deadline": "2027-07-15",
    "first_seen": "2026-12-11",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-16",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/355353",
@@ -31385,6 +31049,27 @@
    "change": "Deadline: 2027-06-01 -> 2029-06-26; Status: Forthcoming -> Open"
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/360642",
+   "source": "US",
+   "identifier": "PAR-28-064",
+   "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": 1500000,
+   "currency": "USD",
+   "deadlines": [
+    "2029-06-27"
+   ],
+   "next_deadline": "2029-06-27",
+   "first_seen": "2026-12-16",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360160",
    "source": "US",
    "identifier": "PAR-27-057",
@@ -31761,6 +31446,27 @@
    "first_seen": "2026-12-04",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/362722",
+   "source": "US",
+   "identifier": "PAR-28-096",
+   "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2029-09-25"
+   ],
+   "next_deadline": "2029-09-25",
+   "first_seen": "",
+   "changed_on": "2026-12-16",
+   "change": "Deadline: 2027-01-25 -> 2029-09-25; Status: Forthcoming -> Open"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/361322",
@@ -33317,27 +33023,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/347680",
-   "source": "US",
-   "identifier": "23-578",
-   "title": "Infrastructure Innovation for Biological Research (Innovation)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2023-04-21",
-   "deadline_model": "",
-   "budget": 18000000,
-   "currency": "USD",
-   "deadlines": [
-    "2076-10-30"
-   ],
-   "next_deadline": "2076-10-30",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/347679",
    "source": "US",
    "identifier": "23-580",
@@ -33462,6 +33147,27 @@
    "first_seen": "",
    "changed_on": "2026-12-08",
    "change": "Deadline: 2076-10-27 -> 2076-12-07"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/347680",
+   "source": "US",
+   "identifier": "23-578",
+   "title": "Infrastructure Innovation for Biological Research (Innovation)",
+   "type": "Grant",
+   "programme": "U.S. National Science Foundation (NSF)",
+   "call": "U.S. National Science Foundation",
+   "status": "Open",
+   "opening_date": "2023-04-21",
+   "deadline_model": "",
+   "budget": 18000000,
+   "currency": "USD",
+   "deadlines": [
+    "2076-12-15"
+   ],
+   "next_deadline": "2076-12-15",
+   "first_seen": "",
+   "changed_on": "2026-12-16",
+   "change": "Deadline: 2076-10-30 -> 2076-12-15"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/358289",
