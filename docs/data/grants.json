@@ -1,132 +1,26 @@
 {
- "generated_at": "2026-12-16T16:01:46Z",
+ "generated_at": "2026-12-17T11:44:03Z",
  "calls": [
   {
-   "url": "https://www.grants.gov/search-results-detail/364098",
+   "url": "https://www.grants.gov/search-results-detail/364143",
    "source": "US",
-   "identifier": "20261209-GE-GI-BP-BR-GGX",
-   "title": "Public Humanities Projects",
-   "type": "Grant",
-   "programme": "National Endowment for the Humanities (NEH)",
-   "call": "National Endowment for the Humanities",
-   "status": "Open",
-   "opening_date": "2026-10-16",
-   "deadline_model": "",
-   "budget": 6000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-16"
-   ],
-   "next_deadline": "2026-12-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364276",
-   "source": "US",
-   "identifier": "27PR30C1",
-   "title": "Evidence-Informed Practices in the Management of Women’s Prisons",
+   "identifier": "O-OVC-2026-172807",
+   "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program – Invited Notice of Funding Opportunity",
    "type": "Cooperative Agreement",
    "programme": "Department of Justice (USDOJ)",
-   "call": "National Institute of Corrections",
+   "call": "Office for Victims of Crime",
    "status": "Open",
-   "opening_date": "2026-11-17",
+   "opening_date": "2026-10-22",
    "deadline_model": "",
-   "budget": 125000,
+   "budget": 1000000,
    "currency": "USD",
    "deadlines": [
-    "2026-12-16"
+    "2026-12-17"
    ],
-   "next_deadline": "2026-12-16",
+   "next_deadline": "2026-12-17",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362893",
-   "source": "US",
-   "identifier": "F26AS00104",
-   "title": "F26AS00104 State ANS Management Plan 2026",
-   "type": "Grant",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Fish and Wildlife Service",
-   "status": "Open",
-   "opening_date": "2026-06-19",
-   "deadline_model": "",
-   "budget": 4084000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-16"
-   ],
-   "next_deadline": "2026-12-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363966",
-   "source": "US",
-   "identifier": "HHS-2027-ACL-NIDILRR-BISA-0308",
-   "title": "Small Business Innovation Research (SBIR) program, Phase I",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Administration for Community Living",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-16",
-   "deadline_model": "estimated",
-   "budget": 1100000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-16"
-   ],
-   "next_deadline": "2026-12-16",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
-   "source": "EU",
-   "identifier": "HORIZON-EIT-2025-KIC-IBA-F",
-   "title": "Seedbed Venture Catalyst Call for Startups",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-11-06",
-   "deadline_model": "multiple cut-off",
-   "budget": 480000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-16",
-    "2027-01-27"
-   ],
-   "next_deadline": "2026-12-16",
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364352",
-   "source": "US",
-   "identifier": "O-OJJDP-2026-172836",
-   "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Office of Juvenile Justice Delinquency Prevention ",
-   "status": "Open",
-   "opening_date": "2026-12-07",
-   "deadline_model": "",
-   "budget": 31880315,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-16"
-   ],
-   "next_deadline": "2026-12-16",
-   "first_seen": "2026-12-08",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-17",
+   "change": "Deadline: 2027-01-06 -> 2026-12-17"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364008",
@@ -763,27 +657,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363729",
-   "source": "US",
-   "identifier": "NOAA-NMFS-SE-2027-33642",
-   "title": "SEFSC Bluefin Tuna Research Program",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Commerce (DOC)",
-   "call": "DOC NOAA - ERA Production",
-   "status": "Open",
-   "opening_date": "2026-08-27",
-   "deadline_model": "",
-   "budget": 600000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-31"
-   ],
-   "next_deadline": "2026-12-31",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363343",
    "source": "US",
    "identifier": "RFA-IP-27-026",
@@ -1364,27 +1237,6 @@
    ],
    "next_deadline": "2027-01-06",
    "first_seen": "2026-12-11",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364143",
-   "source": "US",
-   "identifier": "O-OVC-2026-172807",
-   "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program – Invited Notice of Funding Opportunity",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Office for Victims of Crime",
-   "status": "Open",
-   "opening_date": "2026-10-22",
-   "deadline_model": "",
-   "budget": 1000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-06"
-   ],
-   "next_deadline": "2027-01-06",
-   "first_seen": "",
    "changed_on": "",
    "change": ""
   },
@@ -2483,6 +2335,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363729",
+   "source": "US",
+   "identifier": "NOAA-NMFS-SE-2027-33642",
+   "title": "SEFSC Bluefin Tuna Research Program",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Commerce (DOC)",
+   "call": "DOC NOAA - ERA Production",
+   "status": "Open",
+   "opening_date": "2026-08-27",
+   "deadline_model": "",
+   "budget": 600000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-13"
+   ],
+   "next_deadline": "2027-01-13",
+   "first_seen": "",
+   "changed_on": "2026-12-17",
+   "change": "Deadline: 2026-12-31 -> 2027-01-13"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/348260",
    "source": "US",
    "identifier": "23-568",
@@ -3197,6 +3070,27 @@
    ],
    "next_deadline": "2027-01-15",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364425",
+   "source": "US",
+   "identifier": "G27AS00091",
+   "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of the Interior (DOI)",
+   "call": "Geological Survey",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "",
+   "budget": 200000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-18"
+   ],
+   "next_deadline": "2027-01-18",
+   "first_seen": "2026-12-17",
    "changed_on": "",
    "change": ""
   },
@@ -4678,6 +4572,28 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
+   "source": "EU",
+   "identifier": "HORIZON-EIT-2025-KIC-IBA-F",
+   "title": "Seedbed Venture Catalyst Call for Startups",
+   "type": "Cascade funding call",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-11-06",
+   "deadline_model": "multiple cut-off",
+   "budget": 480000,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-12-16",
+    "2027-01-27"
+   ],
+   "next_deadline": "2027-01-27",
+   "first_seen": "2026-12-03",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/355987",
    "source": "US",
    "identifier": "PAR-24-260",
@@ -5437,6 +5353,27 @@
    "first_seen": "2026-12-04",
    "changed_on": "2026-12-05",
    "change": "Deadline: 2028-02-01 -> 2027-02-01"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364426",
+   "source": "US",
+   "identifier": "ED-GRANT-27-014",
+   "title": "Upward Bound Program (UB)",
+   "type": "Grant",
+   "programme": "Department of Labor (DOL)",
+   "call": "Office of Postsecondary Education ",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "",
+   "budget": 352134055,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-01"
+   ],
+   "next_deadline": "2027-02-01",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364196",
@@ -8634,6 +8571,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364430",
+   "source": "US",
+   "identifier": "CDC-RFA-TU-27-0020",
+   "title": "Public Health Crisis Response Cooperative Agreement",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Centers for Disease Control - ORR",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-16",
+   "deadline_model": "estimated",
+   "budget": 500000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-15"
+   ],
+   "next_deadline": "2027-02-15",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14704",
    "source": "EU",
    "identifier": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-64",
@@ -10536,6 +10494,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364424",
+   "source": "US",
+   "identifier": "NOAA-SEC-OED-2027-35058",
+   "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Commerce (DOC)",
+   "call": "DOC NOAA - ERA Production",
+   "status": "Open",
+   "opening_date": "2026-12-16",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-01"
+   ],
+   "next_deadline": "2027-03-01",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/361104",
    "source": "US",
    "identifier": "PAR-27-069",
@@ -11173,7 +11152,7 @@
    "type": "Cascade funding call",
    "programme": "Horizon Europe (HORIZON)",
    "call": "",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadline_model": "single-stage",
    "budget": 86439583,
@@ -11183,8 +11162,8 @@
    ],
    "next_deadline": "2027-03-04",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EURATOM-2027-01-01",
@@ -11992,7 +11971,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-SPORT-2027-CB",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadline_model": "single-stage",
    "budget": 2620000,
@@ -12002,8 +11981,8 @@
    ],
    "next_deadline": "2027-03-09",
    "first_seen": "2026-11-28",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP",
@@ -12013,7 +11992,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-SPORT-2027",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadline_model": "single-stage",
    "budget": 69243000,
@@ -12023,8 +12002,8 @@
    ],
    "next_deadline": "2027-03-09",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP",
@@ -12034,7 +12013,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-SPORT-2027",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadline_model": "single-stage",
    "budget": 69243000,
@@ -12044,8 +12023,8 @@
    ],
    "next_deadline": "2027-03-09",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-PCOOP-ENGO",
@@ -12869,6 +12848,27 @@
    ],
    "next_deadline": "2027-03-17",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT",
+   "source": "EU",
+   "identifier": "CERV-2027-CITIZENS-TOWN-NT",
+   "title": "Networks of Towns",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-CITIZENS-TOWN-NT",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "single-stage",
+   "budget": 13000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-17"
+   ],
+   "next_deadline": "2027-03-17",
+   "first_seen": "2026-12-17",
    "changed_on": "",
    "change": ""
   },
@@ -17369,6 +17369,111 @@
    ],
    "next_deadline": "2027-05-20",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA",
+   "source": "EU",
+   "identifier": "CERV-2027-EQUAL-DISA",
+   "title": "Promoting the rights of persons with disabilities.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "next_deadline": "2027-05-20",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT",
+   "source": "EU",
+   "identifier": "CERV-2027-EQUAL-DIVERSITYMGT",
+   "title": "Promoting diversity management and inclusion in public and private sector workplaces.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "next_deadline": "2027-05-20",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ",
+   "source": "EU",
+   "identifier": "CERV-2027-EQUAL-LGBTIQ",
+   "title": "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "next_deadline": "2027-05-20",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC",
+   "source": "EU",
+   "identifier": "CERV-2027-EQUAL-RACI-DISC",
+   "title": "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "next_deadline": "2027-05-20",
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED",
+   "source": "EU",
+   "identifier": "CERV-2027-EQUAL-RESTRICTED",
+   "title": "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "next_deadline": "2027-05-20",
+   "first_seen": "2026-12-17",
    "changed_on": "",
    "change": ""
   },
