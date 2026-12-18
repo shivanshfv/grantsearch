@@ -1,69 +1,6 @@
 {
- "generated_at": "2026-12-17T11:44:03Z",
+ "generated_at": "2026-12-18T11:24:42Z",
  "calls": [
-  {
-   "url": "https://www.grants.gov/search-results-detail/364143",
-   "source": "US",
-   "identifier": "O-OVC-2026-172807",
-   "title": "OVC and OVW FY 2026 Victim Services for Angel Families Program – Invited Notice of Funding Opportunity",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Justice (USDOJ)",
-   "call": "Office for Victims of Crime",
-   "status": "Open",
-   "opening_date": "2026-10-22",
-   "deadline_model": "",
-   "budget": 1000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-17"
-   ],
-   "next_deadline": "2026-12-17",
-   "first_seen": "",
-   "changed_on": "2026-12-17",
-   "change": "Deadline: 2027-01-06 -> 2026-12-17"
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364008",
-   "source": "US",
-   "identifier": "W911NF-27-R-A001",
-   "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Defense (DOD)",
-   "call": "Dept of the Army -- Materiel Command",
-   "status": "Open",
-   "opening_date": "2026-09-30",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-17"
-   ],
-   "next_deadline": "2026-12-17",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
-   "source": "EU",
-   "identifier": "EuropeAid/187897/DD/ACT/KG",
-   "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
-   "type": "External action call",
-   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
-   "call": "187897",
-   "status": "Open",
-   "opening_date": "2026-11-03",
-   "deadline_model": "",
-   "budget": 4122000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-18"
-   ],
-   "next_deadline": "2026-12-18",
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://www.grants.gov/search-results-detail/364288",
    "source": "US",
@@ -168,6 +105,27 @@
    "first_seen": "2026-12-03",
    "changed_on": "2026-12-09",
    "change": "Deadline: 2026-12-09 -> 2026-12-22"
+  },
+  {
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187897",
+   "source": "EU",
+   "identifier": "EuropeAid/187897/DD/ACT/KG",
+   "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "187897",
+   "status": "Open",
+   "opening_date": "2026-11-03",
+   "deadline_model": "",
+   "budget": 4122000,
+   "currency": "EUR",
+   "deadlines": [
+    "2026-12-22"
+   ],
+   "next_deadline": "2026-12-22",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
   },
   {
    "url": "https://www.grants.gov/search-results-detail/359782",
@@ -4383,6 +4341,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363532",
+   "source": "US",
+   "identifier": "HRSA-27-027",
+   "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": 3500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-26"
+   ],
+   "next_deadline": "2027-01-26",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/360048",
    "source": "US",
    "identifier": "RFA-DA-28-011",
@@ -5118,6 +5097,27 @@
    "first_seen": "",
    "changed_on": "2026-12-11",
    "change": "Deadline: 2027-01-25 -> 2027-01-29; Status: Forthcoming -> Open"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364422",
+   "source": "US",
+   "identifier": "N00178-27-0001",
+   "title": "NSWCDD NEEC NOFO N00178-27-0001",
+   "type": "Grant",
+   "programme": "Department of Defense (DOD)",
+   "call": "NSWC Dahlgren",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-30"
+   ],
+   "next_deadline": "2027-01-30",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
   },
   {
    "url": "https://www.grants.gov/search-results-detail/363036",
@@ -8614,6 +8614,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363533",
+   "source": "US",
+   "identifier": "HRSA-27-033",
+   "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": 375000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-15"
+   ],
+   "next_deadline": "2027-02-15",
+   "first_seen": "",
+   "changed_on": "2026-12-18",
+   "change": "Deadline: 2027-04-30 -> 2027-02-15; Status: Forthcoming -> Open"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363474",
    "source": "US",
    "identifier": "RFA-RM-28-006",
@@ -9080,6 +9101,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/363523",
+   "source": "US",
+   "identifier": "HRSA-27-023",
+   "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": 5000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-16"
+   ],
+   "next_deadline": "2027-02-16",
+   "first_seen": "",
+   "changed_on": "2026-12-18",
+   "change": "Deadline: 2027-04-30 -> 2027-02-16; Status: Forthcoming -> Open"
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363025",
    "source": "US",
    "identifier": "PAR-27-125",
@@ -9139,6 +9181,27 @@
    ],
    "next_deadline": "2027-02-16",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364432",
+   "source": "US",
+   "identifier": "PAS-MOROCCO-FY27-02",
+   "title": "Celebrating 250 years of bilateral U.S. – Morocco relations",
+   "type": "Cooperative Agreement",
+   "programme": "Department of State (DOS)",
+   "call": "U.S. Mission to Morocco",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-16"
+   ],
+   "next_deadline": "2027-02-16",
+   "first_seen": "2026-12-18",
    "changed_on": "",
    "change": ""
   },
@@ -9689,6 +9752,27 @@
    ],
    "next_deadline": "2027-02-18",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188213PROSPECTSEN",
+   "source": "EU",
+   "identifier": "EuropeAid/188213/DD/ACT/AL",
+   "title": "Support to Albania's EU Accession in Customs and Taxation",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "188213",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": 2000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-19"
+   ],
+   "next_deadline": "2027-02-19",
+   "first_seen": "2026-12-18",
    "changed_on": "",
    "change": ""
   },
@@ -15493,6 +15577,405 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-01",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-01",
+   "title": "Future Networks and Services Flagship",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 20000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-02",
+   "title": "Neuromorphic Communications",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-03",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-03",
+   "title": "Quantum Internet",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-04",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-04",
+   "title": "Electromagnetic Continuum innovations",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-05",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-05",
+   "title": "Wireless Communications",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 12000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-06",
+   "title": "Optical Connectivity for Massive AI",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 12000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-07",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-07",
+   "title": "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 12000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-08",
+   "title": "End-to-end AI-native Smart Networks and Services",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 13000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-09",
+   "title": "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 7000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-01",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-C-01",
+   "title": "Front End Module (FEM) for 6G – Phase 3",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-02",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-C-02",
+   "title": "Quantum Enhanced Connectivity",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "title": "SNS Operational CSA",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "title": "ITU-R IMT-2030 European Evaluation",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 1000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-01",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-01",
+   "title": "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-02",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-02",
+   "title": "Smart Industry",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-03",
+   "title": "Non-Terrestrial Networks (NTN)",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 18000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-04",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-04",
+   "title": "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 20000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-05",
+   "title": "ISAC for public policies",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-06",
+   "source": "EU",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-06",
+   "title": "Quantum Safe Security Project",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "next_deadline": "2027-04-15",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/356888",
    "source": "US",
    "identifier": "PAR-25-131",
@@ -16128,27 +16611,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363523",
-   "source": "US",
-   "identifier": "HRSA-27-023",
-   "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2027-03-01",
-   "deadline_model": "estimated",
-   "budget": 5000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-04-30"
-   ],
-   "next_deadline": "2027-04-30",
-   "first_seen": "",
-   "changed_on": "2026-12-11",
-   "change": "Deadline: 2027-02-23 -> 2027-04-30"
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363407",
    "source": "US",
    "identifier": "HRSA-27-028",
@@ -16210,27 +16672,6 @@
    "first_seen": "2026-12-11",
    "changed_on": "",
    "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/363533",
-   "source": "US",
-   "identifier": "HRSA-27-033",
-   "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2027-03-01",
-   "deadline_model": "estimated",
-   "budget": 375000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-04-30"
-   ],
-   "next_deadline": "2027-04-30",
-   "first_seen": "",
-   "changed_on": "2026-12-11",
-   "change": "Deadline: 2027-01-20 -> 2027-04-30"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/363410",
@@ -17898,27 +18339,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363826",
-   "source": "US",
-   "identifier": "RFA-MD-28-001",
-   "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2027-03-25",
-   "deadline_model": "estimated",
-   "budget": 12000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-05-25"
-   ],
-   "next_deadline": "2027-05-25",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/363926",
    "source": "US",
    "identifier": "RFA-NS-28-009",
@@ -18211,6 +18631,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363826",
+   "source": "US",
+   "identifier": "RFA-MD-28-001",
+   "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "National Institutes of Health",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": 12000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-05-28"
+   ],
+   "next_deadline": "2027-05-28",
+   "first_seen": "",
+   "changed_on": "2026-12-18",
+   "change": "Deadline: 2027-05-25 -> 2027-05-28; Status: Forthcoming -> Open"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13301",
@@ -35486,6 +35927,25 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/364440",
+   "source": "US",
+   "identifier": "PD-25-345Y",
+   "title": "Fire Science Innovations through Research and Education (FIRE)",
+   "type": "Grant",
+   "programme": "U.S. National Science Foundation (NSF)",
+   "call": "U.S. National Science Foundation",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [],
+   "next_deadline": "",
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/362061",
    "source": "US",
    "identifier": "PD-26-367Y",
@@ -35577,6 +36037,25 @@
    "deadlines": [],
    "next_deadline": "",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364433",
+   "source": "US",
+   "identifier": "RFA-FD-27-005",
+   "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Food and Drug Administration",
+   "status": "Forthcoming",
+   "opening_date": "",
+   "deadline_model": "estimated",
+   "budget": 1500000,
+   "currency": "USD",
+   "deadlines": [],
+   "next_deadline": "",
+   "first_seen": "2026-12-18",
    "changed_on": "",
    "change": ""
   },
