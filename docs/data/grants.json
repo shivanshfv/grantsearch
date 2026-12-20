@@ -1,27 +1,6 @@
 {
- "generated_at": "2026-12-19T10:49:52Z",
+ "generated_at": "2026-12-20T10:53:33Z",
  "calls": [
-  {
-   "url": "https://www.grants.gov/search-results-detail/363413",
-   "source": "US",
-   "identifier": "HRSA-27-057",
-   "title": "Family-to-Family Health Information Centers (F2F HIC)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2026-10-20",
-   "deadline_model": "estimated",
-   "budget": 5708250,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-19"
-   ],
-   "next_deadline": "2026-12-19",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://www.grants.gov/search-results-detail/364293",
    "source": "US",
@@ -34322,25 +34301,6 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/358036",
-   "source": "US",
-   "identifier": "25-533",
-   "title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
-   "type": "Grant",
-   "programme": "U.S. National Science Foundation (NSF)",
-   "call": "U.S. National Science Foundation",
-   "status": "Open",
-   "opening_date": "2025-01-07",
-   "deadline_model": "",
-   "budget": 6000000,
-   "currency": "USD",
-   "deadlines": [],
-   "next_deadline": "",
-   "first_seen": "",
-   "changed_on": "2026-12-19",
-   "change": "Deadline: 2027-04-14 -> none"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/325599",
