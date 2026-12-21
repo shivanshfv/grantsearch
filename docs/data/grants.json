@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:53:33Z",
+ "generated_at": "2026-12-21T13:05:54Z",
  "calls": [
   {
    "url": "https://www.grants.gov/search-results-detail/364293",
@@ -1808,6 +1808,28 @@
    "change": ""
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16202",
+   "source": "EU",
+   "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
+   "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)",
+   "type": "Cascade funding call",
+   "programme": "Digital Europe Programme (DIGITAL)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-09-30",
+   "deadline_model": "multiple cut-off",
+   "budget": 15000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-01-11",
+    "2027-01-29"
+   ],
+   "next_deadline": "2027-01-11",
+   "first_seen": "2026-12-21",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17241",
    "source": "EU",
    "identifier": "EDF-2025-DA-SI-GROUND-DAMM",
@@ -2843,7 +2865,7 @@
    "change": ""
   },
   {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187670",
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187670",
    "source": "EU",
    "identifier": "EuropeAid/187670/DD/ACT/Multi",
    "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
@@ -2859,7 +2881,7 @@
     "2027-01-15"
    ],
    "next_deadline": "2027-01-15",
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-12-21",
    "changed_on": "",
    "change": ""
   },
@@ -5351,6 +5373,27 @@
    ],
    "next_deadline": "2027-02-01",
    "first_seen": "2026-12-19",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17606",
+   "source": "EU",
+   "identifier": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
+   "title": "NCC-RO Open Call 1 – Financial Support for Initial Cyber Resilience Act Compliance Assessments",
+   "type": "Cascade funding call",
+   "programme": "Digital Europe Programme (DIGITAL)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-11-30",
+   "deadline_model": "single-stage",
+   "budget": 2000000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-01"
+   ],
+   "next_deadline": "2027-02-01",
+   "first_seen": "2026-12-21",
    "changed_on": "",
    "change": ""
   },
@@ -10407,6 +10450,27 @@
    "change": ""
   },
   {
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187386",
+   "source": "EU",
+   "identifier": "EuropeAid/187386/DD/ACT/MX",
+   "title": "Convocatoria de Propuestas México - 2026",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "187386",
+   "status": "Open",
+   "opening_date": "2026-12-21",
+   "deadline_model": "",
+   "budget": 7178000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-02-25"
+   ],
+   "next_deadline": "2027-02-25",
+   "first_seen": "2026-12-21",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
    "source": "EU",
    "identifier": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
@@ -10912,6 +10976,27 @@
    "first_seen": "2026-11-27",
    "changed_on": "2026-12-02",
    "change": "Status: Forthcoming -> Open"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188325PROSPECTSEN",
+   "source": "EU",
+   "identifier": "EuropeAid/188325/ID/ACT/MK",
+   "title": "MK 24 IPA TR 02 26 Alignment of rail policies and their alignment with the EU requirements together with capacity building of national authorities",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "188325",
+   "status": "Open",
+   "opening_date": "2026-12-21",
+   "deadline_model": "",
+   "budget": 1300000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-02"
+   ],
+   "next_deadline": "2027-03-02",
+   "first_seen": "2026-12-21",
+   "changed_on": "",
+   "change": ""
   },
   {
    "url": "https://www.grants.gov/search-results-detail/364312",
@@ -24645,27 +24730,6 @@
    ],
    "next_deadline": "2027-10-07",
    "first_seen": "2026-11-25",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05",
-   "source": "EU",
-   "identifier": "HORIZON-MISS-2027-04-CIT-05",
-   "title": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
-   "type": "Grant topic",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "HORIZON-MISS-2027-04",
-   "status": "Forthcoming",
-   "opening_date": "2027-02-09",
-   "deadline_model": "single-stage",
-   "budget": 26823812,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-10-07"
-   ],
-   "next_deadline": "2027-10-07",
-   "first_seen": "",
    "changed_on": "",
    "change": ""
   },
