@@ -1,27 +1,6 @@
 {
- "generated_at": "2026-12-23T12:23:58Z",
+ "generated_at": "2026-12-24T12:33:09Z",
  "calls": [
-  {
-   "url": "https://www.grants.gov/search-results-detail/364194",
-   "source": "US",
-   "identifier": "G27AS00090",
-   "title": "Cooperative Agreement for affiliated Partner with the Californian Cooperative Ecosystem Studies Unit",
-   "type": "Cooperative Agreement",
-   "programme": "Department of the Interior (DOI)",
-   "call": "Geological Survey",
-   "status": "Open",
-   "opening_date": "2026-11-02",
-   "deadline_model": "",
-   "budget": 480000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-23"
-   ],
-   "next_deadline": "2026-12-23",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
    "source": "EU",
@@ -3619,111 +3598,6 @@
    "change": ""
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/364198",
-   "source": "US",
-   "identifier": "EPA-OLEM-OBLR-26-02",
-   "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)",
-   "type": "Cooperative Agreement",
-   "programme": "Environmental Protection Agency (EPA)",
-   "call": "Environmental Protection Agency",
-   "status": "Open",
-   "opening_date": "2026-11-02",
-   "deadline_model": "",
-   "budget": 15000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-21"
-   ],
-   "next_deadline": "2027-01-21",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364199",
-   "source": "US",
-   "identifier": "EPA-OLEM-OBLR-26-03",
-   "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)",
-   "type": "Cooperative Agreement",
-   "programme": "Environmental Protection Agency (EPA)",
-   "call": "Environmental Protection Agency",
-   "status": "Open",
-   "opening_date": "2026-11-02",
-   "deadline_model": "",
-   "budget": 13000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-21"
-   ],
-   "next_deadline": "2027-01-21",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364200",
-   "source": "US",
-   "identifier": "EPA-OLEM-OBLR-26-04",
-   "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)",
-   "type": "Cooperative Agreement",
-   "programme": "Environmental Protection Agency (EPA)",
-   "call": "Environmental Protection Agency",
-   "status": "Open",
-   "opening_date": "2026-11-02",
-   "deadline_model": "",
-   "budget": 12000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-21"
-   ],
-   "next_deadline": "2027-01-21",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364201",
-   "source": "US",
-   "identifier": "EPA-OLEM-OBLR-26-05",
-   "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants",
-   "type": "Cooperative Agreement",
-   "programme": "Environmental Protection Agency (EPA)",
-   "call": "Environmental Protection Agency",
-   "status": "Open",
-   "opening_date": "2026-11-02",
-   "deadline_model": "",
-   "budget": 10000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-21"
-   ],
-   "next_deadline": "2027-01-21",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364202",
-   "source": "US",
-   "identifier": "EPA-OLEM-OBLR-26-06",
-   "title": "FY27 Guidelines for Brownfield Cleanup Grants",
-   "type": "Cooperative Agreement",
-   "programme": "Environmental Protection Agency (EPA)",
-   "call": "Environmental Protection Agency",
-   "status": "Open",
-   "opening_date": "2026-11-02",
-   "deadline_model": "",
-   "budget": 14000000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-21"
-   ],
-   "next_deadline": "2027-01-21",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/IMCAP-2027-INFOME",
    "source": "EU",
    "identifier": "IMCAP-2027-INFOME",
@@ -4673,6 +4547,111 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364198",
+   "source": "US",
+   "identifier": "EPA-OLEM-OBLR-26-02",
+   "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)",
+   "type": "Cooperative Agreement",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-11-02",
+   "deadline_model": "",
+   "budget": 15000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-28"
+   ],
+   "next_deadline": "2027-01-28",
+   "first_seen": "",
+   "changed_on": "2026-12-24",
+   "change": "Deadline: 2027-01-21 -> 2027-01-28"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364199",
+   "source": "US",
+   "identifier": "EPA-OLEM-OBLR-26-03",
+   "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)",
+   "type": "Cooperative Agreement",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-11-02",
+   "deadline_model": "",
+   "budget": 13000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-28"
+   ],
+   "next_deadline": "2027-01-28",
+   "first_seen": "",
+   "changed_on": "2026-12-24",
+   "change": "Deadline: 2027-01-21 -> 2027-01-28"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364200",
+   "source": "US",
+   "identifier": "EPA-OLEM-OBLR-26-04",
+   "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)",
+   "type": "Cooperative Agreement",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-11-02",
+   "deadline_model": "",
+   "budget": 12000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-28"
+   ],
+   "next_deadline": "2027-01-28",
+   "first_seen": "",
+   "changed_on": "2026-12-24",
+   "change": "Deadline: 2027-01-21 -> 2027-01-28"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364201",
+   "source": "US",
+   "identifier": "EPA-OLEM-OBLR-26-05",
+   "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants",
+   "type": "Cooperative Agreement",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-11-02",
+   "deadline_model": "",
+   "budget": 10000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-28"
+   ],
+   "next_deadline": "2027-01-28",
+   "first_seen": "",
+   "changed_on": "2026-12-24",
+   "change": "Deadline: 2027-01-21 -> 2027-01-28"
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364202",
+   "source": "US",
+   "identifier": "EPA-OLEM-OBLR-26-06",
+   "title": "FY27 Guidelines for Brownfield Cleanup Grants",
+   "type": "Cooperative Agreement",
+   "programme": "Environmental Protection Agency (EPA)",
+   "call": "Environmental Protection Agency",
+   "status": "Open",
+   "opening_date": "2026-11-02",
+   "deadline_model": "",
+   "budget": 14000000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-28"
+   ],
+   "next_deadline": "2027-01-28",
+   "first_seen": "",
+   "changed_on": "2026-12-24",
+   "change": "Deadline: 2027-01-21 -> 2027-01-28"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-FIP-01",
@@ -11289,6 +11268,27 @@
    "change": "Status: Forthcoming -> Open"
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17042",
+   "source": "EU",
+   "identifier": "HORIZON-CL6-2026-03-GOVERNANCE-06",
+   "title": "GeoCommons open call (2027-03G)",
+   "type": "Cascade funding call",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-03",
+   "deadline_model": "single-stage",
+   "budget": 3600000,
+   "currency": "EUR",
+   "deadlines": [
+    "2027-03-03"
+   ],
+   "next_deadline": "2027-03-03",
+   "first_seen": "2026-12-24",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/364255",
    "source": "US",
    "identifier": "26-510",
@@ -11936,27 +11936,6 @@
    ],
    "next_deadline": "2027-03-05",
    "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/359868",
-   "source": "US",
-   "identifier": "TEMP-28924",
-   "title": "Dementia Care and/or Caregiver Support Intervention Research - Stages II - V (R61/R33 - Clinical Trial Required)",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "National Institutes of Health",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-22",
-   "deadline_model": "estimated",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-03-05"
-   ],
-   "next_deadline": "2027-03-05",
-   "first_seen": "2026-12-22",
    "changed_on": "",
    "change": ""
   },
