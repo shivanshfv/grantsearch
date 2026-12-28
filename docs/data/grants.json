@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:33:09Z",
+ "generated_at": "2026-12-28T14:26:12Z",
  "calls": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
@@ -5559,6 +5559,27 @@
    ],
    "next_deadline": "2027-02-01",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364480",
+   "source": "US",
+   "identifier": "OFOP0004052",
+   "title": "Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028",
+   "type": "Cooperative Agreement",
+   "programme": "Department of State (DOS)",
+   "call": "U.S. Mission to the Philippines",
+   "status": "Open",
+   "opening_date": "2026-12-28",
+   "deadline_model": "",
+   "budget": 150000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-02-01"
+   ],
+   "next_deadline": "2027-02-01",
+   "first_seen": "2026-12-28",
    "changed_on": "",
    "change": ""
   },
@@ -13685,6 +13706,27 @@
    ],
    "next_deadline": "2027-03-18",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364481",
+   "source": "US",
+   "identifier": "HRSA-27-106",
+   "title": "Preventive Medicine Residency (PMR)",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-15",
+   "deadline_model": "estimated",
+   "budget": 7100000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-03-19"
+   ],
+   "next_deadline": "2027-03-19",
+   "first_seen": "2026-12-28",
    "changed_on": "",
    "change": ""
   },
