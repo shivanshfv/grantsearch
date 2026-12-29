@@ -1,69 +1,6 @@
 {
- "generated_at": "2026-12-28T14:26:12Z",
+ "generated_at": "2026-12-29T13:36:48Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
-   "source": "EU",
-   "identifier": "CERV-2024-CITIZENS-VALUES",
-   "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
-   "type": "Cascade funding call",
-   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-27",
-   "deadline_model": "single-stage",
-   "budget": 587927,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-28"
-   ],
-   "next_deadline": "2026-12-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16842",
-   "source": "EU",
-   "identifier": "CREA-CULT-2025-COOP-UA-2",
-   "title": "Cultural Horizons: Artistic Mobility",
-   "type": "Cascade funding call",
-   "programme": "Creative Europe Programme (CREA)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-26",
-   "deadline_model": "single-stage",
-   "budget": 220000,
-   "currency": "EUR",
-   "deadlines": [
-    "2026-12-28"
-   ],
-   "next_deadline": "2026-12-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/364171",
-   "source": "US",
-   "identifier": "FM-CCFP-27-001",
-   "title": "FY 2027 Crash Causal Factors Program",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Transportation (DOT)",
-   "call": "DOT-Federal Motor Carrier Safety Administration",
-   "status": "Open",
-   "opening_date": "2026-10-29",
-   "deadline_model": "",
-   "budget": 7000000,
-   "currency": "USD",
-   "deadlines": [
-    "2026-12-28"
-   ],
-   "next_deadline": "2026-12-28",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001",
    "source": "EU",
@@ -4819,6 +4756,27 @@
    ],
    "next_deadline": "2027-01-28",
    "first_seen": "",
+   "changed_on": "",
+   "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/364482",
+   "source": "US",
+   "identifier": "W9126G272SOI9598",
+   "title": "Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida",
+   "type": "Cooperative Agreement",
+   "programme": "Department of Defense (DOD)",
+   "call": "Fort Worth District",
+   "status": "Open",
+   "opening_date": "2026-12-28",
+   "deadline_model": "",
+   "budget": null,
+   "currency": "USD",
+   "deadlines": [
+    "2027-01-28"
+   ],
+   "next_deadline": "2027-01-28",
+   "first_seen": "2026-12-29",
    "changed_on": "",
    "change": ""
   },
@@ -13668,27 +13626,6 @@
    "change": "Deadline: 2027-02-11 -> 2027-03-18"
   },
   {
-   "url": "https://www.grants.gov/search-results-detail/363508",
-   "source": "US",
-   "identifier": "HRSA-27-046",
-   "title": "Rural Residency Planning and Development Program",
-   "type": "Grant",
-   "programme": "Department of Health and Human Services (HHS)",
-   "call": "Health Resources and Services Administration",
-   "status": "Forthcoming",
-   "opening_date": "2026-12-18",
-   "deadline_model": "estimated",
-   "budget": 11250000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-03-18"
-   ],
-   "next_deadline": "2027-03-18",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
    "url": "https://www.grants.gov/search-results-detail/364247",
    "source": "US",
    "identifier": "NNH26ZTR001N-26NSTGRO-B4",
@@ -16751,6 +16688,27 @@
    "change": ""
   },
   {
+   "url": "https://www.grants.gov/search-results-detail/355742",
+   "source": "US",
+   "identifier": "HHS-2025-ACF-ACYF-CS-0067",
+   "title": "Standing Announcement for Tribal Title IV-E Plan Development Grants",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Administration for Children and Families - ACYF/CB",
+   "status": "Forthcoming",
+   "opening_date": "2027-02-19",
+   "deadline_model": "estimated",
+   "budget": 1500000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "next_deadline": "2027-04-22",
+   "first_seen": "2026-12-29",
+   "changed_on": "",
+   "change": ""
+  },
+  {
    "url": "https://www.grants.gov/search-results-detail/363974",
    "source": "US",
    "identifier": "HHS-2027-ACL-NIDILRR-REGE-0313",
@@ -18271,6 +18229,27 @@
    "first_seen": "",
    "changed_on": "",
    "change": ""
+  },
+  {
+   "url": "https://www.grants.gov/search-results-detail/363508",
+   "source": "US",
+   "identifier": "HRSA-27-046",
+   "title": "Rural Residency Planning and Development Program",
+   "type": "Grant",
+   "programme": "Department of Health and Human Services (HHS)",
+   "call": "Health Resources and Services Administration",
+   "status": "Forthcoming",
+   "opening_date": "2027-03-08",
+   "deadline_model": "estimated",
+   "budget": 11250000,
+   "currency": "USD",
+   "deadlines": [
+    "2027-05-17"
+   ],
+   "next_deadline": "2027-05-17",
+   "first_seen": "",
+   "changed_on": "2026-12-29",
+   "change": "Deadline: 2027-03-18 -> 2027-05-17"
   },
   {
    "url": "https://www.grants.gov/search-results-detail/359966",
