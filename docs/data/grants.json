@@ -1,69 +1,6 @@
 {
- "generated_at": "2027-01-01T13:44:02Z",
+ "generated_at": "2027-01-02T12:19:53Z",
  "calls": [
-  {
-   "url": "https://www.grants.gov/search-results-detail/362880",
-   "source": "US",
-   "identifier": "OFH-2600-DC-021A",
-   "title": "Fair Housing Initiatives Program - Education and Outreach Initiative",
-   "type": "Grant",
-   "programme": "Department of Housing and Urban Development (HUD)",
-   "call": "Department of Housing and Urban Development",
-   "status": "Open",
-   "opening_date": "2026-07-02",
-   "deadline_model": "",
-   "budget": 10750000,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-01"
-   ],
-   "next_deadline": "2027-01-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/362827",
-   "source": "US",
-   "identifier": "OFH-2600-DC-021C",
-   "title": "FAIR HOUSING INITIATIVES PROGRAM PRIVATE ENFORCEMENT INITIATIVE",
-   "type": "Grant",
-   "programme": "Department of Housing and Urban Development (HUD)",
-   "call": "Department of Housing and Urban Development",
-   "status": "Open",
-   "opening_date": "2026-07-02",
-   "deadline_model": "",
-   "budget": 13546112,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-01"
-   ],
-   "next_deadline": "2027-01-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://www.grants.gov/search-results-detail/361080",
-   "source": "US",
-   "identifier": "W912HZ26S0001",
-   "title": "ERDC Broad Agency Announcement",
-   "type": "Cooperative Agreement",
-   "programme": "Department of Defense (DOD)",
-   "call": "Engineer Research and Development Center",
-   "status": "Open",
-   "opening_date": "2026-01-02",
-   "deadline_model": "",
-   "budget": null,
-   "currency": "USD",
-   "deadlines": [
-    "2027-01-01"
-   ],
-   "next_deadline": "2027-01-01",
-   "first_seen": "",
-   "changed_on": "",
-   "change": ""
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11143",
    "source": "EU",
@@ -12294,27 +12231,6 @@
    ],
    "next_deadline": "2027-03-11",
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": ""
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB",
-   "source": "EU",
-   "identifier": "ERASMUS-EDU-2027-POL-EXP-CB",
-   "title": "Capacity building for advisory and support services on evidence-based school improvement",
-   "type": "Grant topic",
-   "programme": "Erasmus (ERASMUS )",
-   "call": "ERASMUS-EDU-2027-POL-EXP-CB",
-   "status": "Open",
-   "opening_date": "2026-12-16",
-   "deadline_model": "single-stage",
-   "budget": 30000000,
-   "currency": "EUR",
-   "deadlines": [
-    "2027-03-11"
-   ],
-   "next_deadline": "2027-03-11",
-   "first_seen": "2026-12-16",
    "changed_on": "",
    "change": ""
   },
